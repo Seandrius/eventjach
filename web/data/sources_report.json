@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-13T15:58:58-03:00",
+  "generated_at": "2026-12-13T20:24:27-03:00",
   "stats": {
-    "total": 377,
+    "total": 339,
     "by_category": {
       "deportivo": 33,
-      "cine": 25,
+      "cine": 24,
       "teatro": 46,
-      "recital": 199,
-      "eventos": 74
+      "recital": 196,
+      "eventos": 40
     },
     "by_zone": {
-      "CABA": 344,
+      "CABA": 306,
       "AMBA / Zona Norte": 8,
       "Interior": 25
     },
     "by_status": {
-      "libre": 87,
-      "abierta": 279,
+      "libre": 50,
+      "abierta": 278,
       "proxima": 11
     },
-    "sources_ok": 16,
+    "sources_ok": 14,
     "sources_total": 16
   },
   "sources": [
@@ -69,7 +69,7 @@
       "id": "konex",
       "name": "Ciudad Cultural Konex",
       "status": "ok",
-      "raw_count": 11,
+      "raw_count": 10,
       "error": ""
     },
     {
@@ -101,20 +101,6 @@
       "error": ""
     },
     {
-      "id": "mnba",
-      "name": "Museo Nacional de Bellas Artes",
-      "status": "ok",
-      "raw_count": 6,
-      "error": ""
-    },
-    {
-      "id": "palaciolibertad",
-      "name": "Palacio Libertad (CCK)",
-      "status": "ok",
-      "raw_count": 31,
-      "error": ""
-    },
-    {
       "id": "teatropicadero",
       "name": "Teatro Picadero",
       "status": "ok",
@@ -134,6 +120,20 @@
       "status": "ok",
       "raw_count": 9,
       "error": ""
+    },
+    {
+      "id": "mnba",
+      "name": "Museo Nacional de Bellas Artes",
+      "status": "error",
+      "raw_count": 0,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "palaciolibertad",
+      "name": "Palacio Libertad (CCK)",
+      "status": "error",
+      "raw_count": 0,
+      "error": "HTTP Error 403: Forbidden"
     }
   ]
 }
