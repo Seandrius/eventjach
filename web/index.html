@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#4f46e5" />
+  <title>EventJach · Radar de Eventos BA &amp; Argentina</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="wrap header-inner">
+      <div class="brand-block">
+        <div class="eyebrow">
+          <span class="dot-live"></span>
+          <span>EventJach v3 · Horizonte 6 meses</span>
+          <button type="button" id="btn-sources" class="chip-meta" title="Ver estado de las fuentes de recolección">
+            Cargando fuentes…
+          </button>
+        </div>
+        <h1>Radar de Eventos</h1>
+        <p class="subtitle">
+          Cultura y ocio en <strong>Caballito, CABA y Zona Norte</strong> · Running, trail, trekking, festivales y deportes en <strong>Argentina</strong>
+        </p>
+      </div>
+
+      <div class="header-actions">
+        <div class="kpi-strip" role="group" aria-label="Accesos rápidos">
+          <button type="button" class="kpi-card" id="kpi-weekend" title="Filtrar eventos de este fin de semana">
+            <strong id="stat-weekend">0</strong>
+            <span>Este finde</span>
+          </button>
+          <button type="button" class="kpi-card kpi-warn" id="kpi-upcoming" title="Ver preventas y entradas que abren pronto">
+            <strong id="stat-upcoming">0</strong>
+            <span>Abre pronto</span>
+          </button>
+          <button type="button" class="kpi-card kpi-new" id="kpi-new" title="Ver eventos incorporados recientemente">
+            <strong id="stat-new">0</strong>
+            <span>Nuevos</span>
+          </button>
+          <button type="button" class="kpi-card kpi-mine" id="kpi-mine" title="Abrir mi agenda personal y respaldo">
+            <strong id="stat-mine">0</strong>
+            <span>Mi agenda ↗</span>
+          </button>
+        </div>
+
+        <button type="button" id="btn-theme" class="icon-btn" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+          🌙
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="control-bar" aria-label="Vistas y filtros">
+    <div class="wrap control-inner">
+      <!-- Fila 1: Vistas + Orden / Búsqueda -->
+      <div class="bar-row bar-top">
+        <div class="view-tabs" id="view-tabs" role="tablist" aria-label="Modos de visualización"></div>
+
+        <div class="search-wrap">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Buscar banda, obra, carrera, barrio, provincia…"
+            autocomplete="off"
+          />
+          <button type="button" id="btn-clear-search" class="clear-btn hidden" aria-label="Limpiar búsqueda">✕</button>
+        </div>
+      </div>
+
+      <!-- Fila 2: Filtros rápidos -->
+      <div class="bar-row bar-filters">
+        <select id="filter-period" aria-label="Horizonte temporal">
+          <option value="all">Horizonte: 6 meses</option>
+          <option value="weekend">Este fin de semana</option>
+          <option value="week">Próximos 7 días</option>
+          <option value="month">Próximos 30 días</option>
+          <option value="later">En 1 a 6 meses (previsión)</option>
+        </select>
+
+        <select id="filter-zone" aria-label="Zona geográfica">
+          <option value="all">Todas las zonas</option>
+          <option value="near">📍 Cerca de Caballito (&lt; 5 km)</option>
+          <option value="CABA">CABA</option>
+          <option value="AMBA / Zona Norte">AMBA / Zona Norte</option>
+          <option value="Interior">Interior (Argentina)</option>
+        </select>
+
+        <select id="filter-access" aria-label="Estado y filtro personal">
+          <option value="all">Todos los accesos</option>
+          <option value="free">Solo gratuitos / libre</option>
+          <option value="abierta">Entradas a la venta</option>
+          <option value="proxima">Abre pronto / preventa</option>
+          <option value="new">✨ Solo nuevos (últimos 7 días)</option>
+          <option value="interested">★ Me interesa</option>
+          <option value="going">🎟 Voy (tengo entrada)</option>
+          <option value="hidden">👁 Ver eventos ocultos</option>
+        </select>
+
+        <select id="sort-by" aria-label="Ordenar tarjetas">
+          <option value="grouped">Tarjetas: Agrupadas</option>
+          <option value="date">Orden: Próximos primero</option>
+          <option value="distance">Orden: Más cerca de Caballito</option>
+        </select>
+
+        <button type="button" id="btn-reset" class="ghost-btn hidden">Limpiar filtros</button>
+      </div>
+
+      <!-- Fila 3: 5 Categorías -->
+      <div class="bar-row pills-scroll" id="cat-pills" role="group" aria-label="Categorías"></div>
+
+      <!-- Fila 4: Subfiltros dinámicos (se muestra al elegir una categoría) -->
+      <div class="bar-row pills-scroll sub-row hidden" id="subcat-pills" role="group" aria-label="Subcategorías"></div>
+    </div>
+  </nav>
+
+  <main class="wrap main-content">
+    <div id="status-banner" class="status-banner"></div>
+    <div id="view-output"></div>
+  </main>
+
+  <footer class="app-footer">
+    <div class="wrap footer-inner">
+      <span>EventJach v3 · Datos verificados automáticamente desde fuentes abiertas</span>
+      <span id="footer-meta"></span>
+    </div>
+  </footer>
+
+  <!-- Modal detalle de evento -->
+  <dialog id="event-dialog" class="modal" aria-labelledby="dlg-title"></dialog>
+
+  <!-- Modal Mi Agenda (Favoritos, Voy, Ocultos, Respaldo) -->
+  <dialog id="mine-dialog" class="modal modal-wide" aria-labelledby="mine-title"></dialog>
+
+  <!-- Modal Fuentes y estado del recolector -->
+  <dialog id="sources-dialog" class="modal modal-wide" aria-labelledby="src-title"></dialog>
+
+  <!-- Modal de eventos del día (Calendario) -->
+  <dialog id="day-dialog" class="modal" aria-labelledby="day-title"></dialog>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+    defer
+  ></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

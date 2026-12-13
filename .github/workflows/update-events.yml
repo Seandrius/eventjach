@@ -1,0 +1,61 @@
+name: Actualizar eventos y publicar web app
+
+on:
+  # Se ejecuta automaticamente todos los lunes y jueves a las 08:00 hora Argentina (11:00 UTC)
+  schedule:
+    - cron: "0 11 * * 1,4"
+  # Tambien corre cuando subis cambios nuevos al repositorio
+  push:
+    branches: ["main"]
+  # Permite tocar el boton "Run workflow" manualmente desde la web o el celular
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar codigo del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Recolectar eventos en vivo desde las 16 fuentes
+        env:
+          TZ: America/Argentina/Buenos_Aires
+        run: python pipeline/run_pipeline.py
+
+      - name: Guardar events.json actualizado en el repositorio
+        run: |
+          git config user.name "EventJach Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/data/events.json web/data/sources_report.json
+          git diff --staged --quiet || git commit -m "chore: actualizar agenda de eventos"
+          git push
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Empaquetar carpeta web/
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

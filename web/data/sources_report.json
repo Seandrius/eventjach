@@ -1,0 +1,139 @@
+{
+  "generated_at": "2026-12-13T15:58:58-03:00",
+  "stats": {
+    "total": 377,
+    "by_category": {
+      "deportivo": 33,
+      "cine": 25,
+      "teatro": 46,
+      "recital": 199,
+      "eventos": 74
+    },
+    "by_zone": {
+      "CABA": 344,
+      "AMBA / Zona Norte": 8,
+      "Interior": 25
+    },
+    "by_status": {
+      "libre": 87,
+      "abierta": 279,
+      "proxima": 11
+    },
+    "sources_ok": 16,
+    "sources_total": 16
+  },
+  "sources": [
+    {
+      "id": "curated",
+      "name": "Agenda Curada (Horizonte 6M + Deportes Espectador)",
+      "status": "ok",
+      "raw_count": 85,
+      "error": ""
+    },
+    {
+      "id": "agendadecine",
+      "name": "Agenda de Cine",
+      "status": "ok",
+      "raw_count": 16,
+      "error": ""
+    },
+    {
+      "id": "bebopclub",
+      "name": "Bebop Club",
+      "status": "ok",
+      "raw_count": 18,
+      "error": ""
+    },
+    {
+      "id": "bairessecreta",
+      "name": "Buenos Aires Secreta",
+      "status": "ok",
+      "raw_count": 4,
+      "error": ""
+    },
+    {
+      "id": "ccrecoleta",
+      "name": "Centro Cultural Recoleta",
+      "status": "ok",
+      "raw_count": 24,
+      "error": ""
+    },
+    {
+      "id": "chacarerean",
+      "name": "Chacarerean Teatre",
+      "status": "ok",
+      "raw_count": 10,
+      "error": ""
+    },
+    {
+      "id": "konex",
+      "name": "Ciudad Cultural Konex",
+      "status": "ok",
+      "raw_count": 11,
+      "error": ""
+    },
+    {
+      "id": "clubdecorredores",
+      "name": "Club de Corredores",
+      "status": "ok",
+      "raw_count": 8,
+      "error": ""
+    },
+    {
+      "id": "camarin",
+      "name": "El Camarín de las Musas",
+      "status": "ok",
+      "raw_count": 5,
+      "error": ""
+    },
+    {
+      "id": "indiehoy",
+      "name": "IndieHoy Agenda",
+      "status": "ok",
+      "raw_count": 161,
+      "error": ""
+    },
+    {
+      "id": "microteatro",
+      "name": "Microteatro BA",
+      "status": "ok",
+      "raw_count": 6,
+      "error": ""
+    },
+    {
+      "id": "mnba",
+      "name": "Museo Nacional de Bellas Artes",
+      "status": "ok",
+      "raw_count": 6,
+      "error": ""
+    },
+    {
+      "id": "palaciolibertad",
+      "name": "Palacio Libertad (CCK)",
+      "status": "ok",
+      "raw_count": 31,
+      "error": ""
+    },
+    {
+      "id": "teatropicadero",
+      "name": "Teatro Picadero",
+      "status": "ok",
+      "raw_count": 10,
+      "error": ""
+    },
+    {
+      "id": "trailrunning_ar",
+      "name": "TrailRunning.ar",
+      "status": "ok",
+      "raw_count": 8,
+      "error": ""
+    },
+    {
+      "id": "usinadelarte",
+      "name": "Usina del Arte",
+      "status": "ok",
+      "raw_count": 9,
+      "error": ""
+    }
+  ]
+}
