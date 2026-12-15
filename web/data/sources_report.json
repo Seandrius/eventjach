@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-13T20:38:27-03:00",
+  "generated_at": "2026-12-15T05:24:11-03:00",
   "stats": {
-    "total": 339,
+    "total": 311,
     "by_category": {
       "deportivo": 33,
-      "cine": 24,
-      "teatro": 46,
-      "recital": 196,
-      "eventos": 40
+      "cine": 19,
+      "teatro": 42,
+      "recital": 188,
+      "eventos": 29
     },
     "by_zone": {
-      "CABA": 306,
+      "CABA": 278,
       "AMBA / Zona Norte": 8,
       "Interior": 25
     },
     "by_status": {
-      "libre": 50,
-      "abierta": 278,
+      "abierta": 272,
+      "libre": 28,
       "proxima": 11
     },
-    "sources_ok": 14,
+    "sources_ok": 13,
     "sources_total": 16
   },
   "sources": [
@@ -52,17 +52,10 @@
       "error": ""
     },
     {
-      "id": "ccrecoleta",
-      "name": "Centro Cultural Recoleta",
-      "status": "ok",
-      "raw_count": 24,
-      "error": ""
-    },
-    {
       "id": "chacarerean",
       "name": "Chacarerean Teatre",
       "status": "ok",
-      "raw_count": 10,
+      "raw_count": 6,
       "error": ""
     },
     {
@@ -90,7 +83,7 @@
       "id": "indiehoy",
       "name": "IndieHoy Agenda",
       "status": "ok",
-      "raw_count": 161,
+      "raw_count": 158,
       "error": ""
     },
     {
@@ -120,6 +113,13 @@
       "status": "ok",
       "raw_count": 9,
       "error": ""
+    },
+    {
+      "id": "ccrecoleta",
+      "name": "Centro Cultural Recoleta",
+      "status": "error",
+      "raw_count": 0,
+      "error": "timed out"
     },
     {
       "id": "mnba",
