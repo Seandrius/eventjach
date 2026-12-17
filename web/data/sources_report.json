@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-15T05:24:11-03:00",
+  "generated_at": "2026-12-17T14:08:32-03:00",
   "stats": {
-    "total": 311,
+    "total": 336,
     "by_category": {
       "deportivo": 33,
-      "cine": 19,
-      "teatro": 42,
-      "recital": 188,
-      "eventos": 29
+      "cine": 22,
+      "teatro": 44,
+      "recital": 194,
+      "eventos": 43
     },
     "by_zone": {
-      "CABA": 278,
+      "CABA": 303,
       "AMBA / Zona Norte": 8,
       "Interior": 25
     },
     "by_status": {
-      "abierta": 272,
-      "libre": 28,
+      "libre": 47,
+      "abierta": 278,
       "proxima": 11
     },
-    "sources_ok": 13,
+    "sources_ok": 14,
     "sources_total": 16
   },
   "sources": [
@@ -52,6 +52,13 @@
       "error": ""
     },
     {
+      "id": "ccrecoleta",
+      "name": "Centro Cultural Recoleta",
+      "status": "ok",
+      "raw_count": 21,
+      "error": ""
+    },
+    {
       "id": "chacarerean",
       "name": "Chacarerean Teatre",
       "status": "ok",
@@ -62,21 +69,21 @@
       "id": "konex",
       "name": "Ciudad Cultural Konex",
       "status": "ok",
-      "raw_count": 10,
+      "raw_count": 14,
       "error": ""
     },
     {
       "id": "clubdecorredores",
       "name": "Club de Corredores",
       "status": "ok",
-      "raw_count": 8,
+      "raw_count": 10,
       "error": ""
     },
     {
       "id": "camarin",
       "name": "El Camarín de las Musas",
       "status": "ok",
-      "raw_count": 5,
+      "raw_count": 7,
       "error": ""
     },
     {
@@ -113,13 +120,6 @@
       "status": "ok",
       "raw_count": 9,
       "error": ""
-    },
-    {
-      "id": "ccrecoleta",
-      "name": "Centro Cultural Recoleta",
-      "status": "error",
-      "raw_count": 0,
-      "error": "timed out"
     },
     {
       "id": "mnba",
