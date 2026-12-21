@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-17T14:08:32-03:00",
+  "generated_at": "2026-12-21T17:07:50-03:00",
   "stats": {
-    "total": 336,
+    "total": 291,
     "by_category": {
-      "deportivo": 33,
-      "cine": 22,
-      "teatro": 44,
-      "recital": 194,
-      "eventos": 43
+      "deportivo": 32,
+      "cine": 18,
+      "teatro": 37,
+      "recital": 160,
+      "eventos": 44
     },
     "by_zone": {
-      "CABA": 303,
+      "CABA": 258,
       "AMBA / Zona Norte": 8,
       "Interior": 25
     },
     "by_status": {
-      "libre": 47,
-      "abierta": 278,
-      "proxima": 11
+      "libre": 38,
+      "abierta": 243,
+      "proxima": 10
     },
     "sources_ok": 14,
     "sources_total": 16
@@ -55,7 +55,7 @@
       "id": "ccrecoleta",
       "name": "Centro Cultural Recoleta",
       "status": "ok",
-      "raw_count": 21,
+      "raw_count": 16,
       "error": ""
     },
     {
@@ -76,28 +76,28 @@
       "id": "clubdecorredores",
       "name": "Club de Corredores",
       "status": "ok",
-      "raw_count": 10,
+      "raw_count": 8,
       "error": ""
     },
     {
       "id": "camarin",
       "name": "El Camarín de las Musas",
       "status": "ok",
-      "raw_count": 7,
+      "raw_count": 9,
       "error": ""
     },
     {
       "id": "indiehoy",
       "name": "IndieHoy Agenda",
       "status": "ok",
-      "raw_count": 158,
+      "raw_count": 131,
       "error": ""
     },
     {
       "id": "microteatro",
       "name": "Microteatro BA",
       "status": "ok",
-      "raw_count": 6,
+      "raw_count": 0,
       "error": ""
     },
     {
@@ -111,7 +111,7 @@
       "id": "trailrunning_ar",
       "name": "TrailRunning.ar",
       "status": "ok",
-      "raw_count": 8,
+      "raw_count": 9,
       "error": ""
     },
     {
