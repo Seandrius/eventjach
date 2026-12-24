@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-21T17:07:50-03:00",
+  "generated_at": "2026-12-24T14:36:08-03:00",
   "stats": {
-    "total": 291,
+    "total": 287,
     "by_category": {
-      "deportivo": 32,
-      "cine": 18,
-      "teatro": 37,
-      "recital": 160,
-      "eventos": 44
+      "deportivo": 33,
+      "cine": 9,
+      "teatro": 36,
+      "recital": 170,
+      "eventos": 39
     },
     "by_zone": {
-      "CABA": 258,
+      "CABA": 254,
       "AMBA / Zona Norte": 8,
       "Interior": 25
     },
     "by_status": {
-      "libre": 38,
-      "abierta": 243,
+      "abierta": 258,
+      "libre": 19,
       "proxima": 10
     },
     "sources_ok": 14,
@@ -62,35 +62,35 @@
       "id": "chacarerean",
       "name": "Chacarerean Teatre",
       "status": "ok",
-      "raw_count": 6,
+      "raw_count": 5,
       "error": ""
     },
     {
       "id": "konex",
       "name": "Ciudad Cultural Konex",
       "status": "ok",
-      "raw_count": 14,
+      "raw_count": 17,
       "error": ""
     },
     {
       "id": "clubdecorredores",
       "name": "Club de Corredores",
       "status": "ok",
-      "raw_count": 8,
+      "raw_count": 10,
       "error": ""
     },
     {
       "id": "camarin",
       "name": "El Camarín de las Musas",
       "status": "ok",
-      "raw_count": 9,
+      "raw_count": 10,
       "error": ""
     },
     {
       "id": "indiehoy",
       "name": "IndieHoy Agenda",
       "status": "ok",
-      "raw_count": 131,
+      "raw_count": 148,
       "error": ""
     },
     {
@@ -118,7 +118,7 @@
       "id": "usinadelarte",
       "name": "Usina del Arte",
       "status": "ok",
-      "raw_count": 9,
+      "raw_count": 0,
       "error": ""
     },
     {
