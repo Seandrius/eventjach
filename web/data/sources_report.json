@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-24T14:36:08-03:00",
+  "generated_at": "2026-12-28T18:25:26-03:00",
   "stats": {
-    "total": 287,
+    "total": 280,
     "by_category": {
       "deportivo": 33,
-      "cine": 9,
-      "teatro": 36,
-      "recital": 170,
-      "eventos": 39
+      "cine": 8,
+      "teatro": 35,
+      "recital": 166,
+      "eventos": 38
     },
     "by_zone": {
-      "CABA": 254,
+      "CABA": 247,
       "AMBA / Zona Norte": 8,
       "Interior": 25
     },
     "by_status": {
-      "abierta": 258,
-      "libre": 19,
+      "abierta": 252,
+      "libre": 18,
       "proxima": 10
     },
     "sources_ok": 14,
@@ -55,7 +55,7 @@
       "id": "ccrecoleta",
       "name": "Centro Cultural Recoleta",
       "status": "ok",
-      "raw_count": 16,
+      "raw_count": 15,
       "error": ""
     },
     {
@@ -69,7 +69,7 @@
       "id": "konex",
       "name": "Ciudad Cultural Konex",
       "status": "ok",
-      "raw_count": 17,
+      "raw_count": 16,
       "error": ""
     },
     {
@@ -90,7 +90,7 @@
       "id": "indiehoy",
       "name": "IndieHoy Agenda",
       "status": "ok",
-      "raw_count": 148,
+      "raw_count": 144,
       "error": ""
     },
     {
