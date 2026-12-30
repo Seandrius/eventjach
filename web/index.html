@@ -26,6 +26,7 @@
           <button type="button" id="btn-sources" class="chip-meta" title="Ver estado de las fuentes de recolección">
             Cargando fuentes…
           </button>
+          <span id="chip-updated" class="chip-date" title="Fecha y hora de la última actualización de eventos"></span>
         </div>
         <h1>Radar de Eventos</h1>
         <p class="subtitle">
@@ -53,9 +54,21 @@
           </button>
         </div>
 
-        <button type="button" id="btn-theme" class="icon-btn" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
-          🌙
-        </button>
+        <div class="header-tools">
+          <button
+            type="button"
+            id="btn-help"
+            class="icon-btn help-btn"
+            aria-label="Cómo actualizar los datos"
+            title="Cómo actualizar los datos (online y PC)"
+            data-tooltip="Cómo actualizar"
+          >
+            ?
+          </button>
+          <button type="button" id="btn-theme" class="icon-btn" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+            🌙
+          </button>
+        </div>
       </div>
     </div>
   </header>
@@ -146,6 +159,9 @@
 
   <!-- Modal de eventos del día (Calendario) -->
   <dialog id="day-dialog" class="modal" aria-labelledby="day-title"></dialog>
+
+  <!-- Modal Ayuda: Cómo actualizar datos -->
+  <dialog id="help-dialog" class="modal modal-wide" aria-labelledby="help-title"></dialog>
 
   <!-- Toast -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>

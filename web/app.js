@@ -373,6 +373,8 @@
     const tot = state.meta.stats?.sources_total ?? state.meta.sources?.length ?? 0;
     $("#btn-sources").textContent = `${ok}/${tot} fuentes OK · ${activeEvents.length} eventos`;
     const dt = state.meta.generated_at ? new Date(state.meta.generated_at).toLocaleString("es-AR", { dateStyle: "medium", timeStyle: "short" }) : "";
+    const dtShort = state.meta.generated_at ? new Date(state.meta.generated_at).toLocaleDateString("es-AR", { day: "numeric", month: "short" }) : "";
+    $("#chip-updated").textContent = dtShort ? `· Act. ${dtShort}` : "";
     $("#footer-meta").textContent = dt ? `Última actualización: ${dt}` : "";
   }
 
@@ -1072,6 +1074,71 @@
     dlg.showModal();
   }
 
+  // Modal de ayuda: cómo actualizar la data
+  function openHelpDialog() {
+    const dt = state.meta.generated_at
+      ? new Date(state.meta.generated_at).toLocaleString("es-AR", { dateStyle: "medium", timeStyle: "short" })
+      : "Sin fecha";
+    const ok = state.meta.stats?.sources_ok ?? 0;
+    const tot = state.meta.stats?.sources_total ?? 0;
+
+    const dlg = $("#help-dialog");
+    dlg.innerHTML = `
+      <div class="dlg-head">
+        <div>
+          <div class="eyebrow">Guía rápida</div>
+          <h2 id="help-title">Cómo actualizar los datos</h2>
+        </div>
+        <button type="button" class="act-ico" data-close-dlg="help-dialog" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="dlg-body">
+        <p style="margin:0;font-size:13px;color:var(--muted)">
+          Última actualización cargada: <strong>${esc(dt)}</strong> (${ok}/${tot} fuentes · ${state.events.length} eventos vigentes).
+        </p>
+
+        <div class="help-grid">
+          <div class="help-card">
+            <h3>📱 Online / Celular (Automático)</h3>
+            <p style="margin:0;color:var(--muted)">
+              Se actualiza <strong>sola</strong> todos los <strong>lunes y jueves</strong>. Si querés forzar una actualización hoy mismo:
+            </p>
+            <ol>
+              <li>Entrá a <strong>GitHub Actions</strong> con el botón de abajo.</li>
+              <li>Tocá <strong>Actualizar eventos y publicar web app</strong>.</li>
+              <li>Tocá el botón <strong>Run workflow</strong> (verde) y esperá ~1 minuto.</li>
+              <li>Volvé acá y tocá <strong>⟳ Recargar datos ahora</strong>.</li>
+            </ol>
+            <div style="margin-top:4px">
+              <a class="btn-secondary" href="https://github.com/seandrius/eventjach/actions" target="_blank" rel="noopener noreferrer">
+                Abrir GitHub Actions ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="help-card">
+            <h3>💻 En tu PC (Local · 16/16 fuentes)</h3>
+            <p style="margin:0;color:var(--muted)">
+              Desde tu PC en Argentina también toma MNBA y Palacio Libertad (bloqueados desde servidores de EE.UU.):
+            </p>
+            <ol>
+              <li>Abrí la carpeta <code>v3/</code> en Windows.</li>
+              <li>Hacé doble clic en <code>actualizar.bat</code> (tarda ~5–10 s).</li>
+              <li>Volvé a esta pestaña y tocá <strong>⟳ Recargar datos ahora</strong> (o <code>Ctrl + F5</code>).</li>
+            </ol>
+            <p style="margin:4px 0 0;font-size:11.5px;color:var(--muted)">
+              Para abrir la app en PC usá siempre <code>iniciar.bat</code>.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="dlg-foot">
+        <button type="button" class="btn-secondary" id="btn-reload-help">⟳ Recargar datos ahora</button>
+        <button type="button" class="btn-primary" data-close-dlg="help-dialog">Entendido</button>
+      </div>
+    `;
+    dlg.showModal();
+  }
+
   // Carga de datos
   async function loadData(showFeedback = false) {
     try {
@@ -1121,6 +1188,7 @@
   // Listeners globales
   function bindEvents() {
     $("#btn-theme").addEventListener("click", toggleTheme);
+    $("#btn-help").addEventListener("click", openHelpDialog);
     $("#btn-sources").addEventListener("click", openSourcesDialog);
     $("#kpi-mine").addEventListener("click", openMineDialog);
 
@@ -1200,6 +1268,10 @@
       if (t.id === "btn-empty-reset") return resetFilters();
       if (t.id === "btn-reload-json") {
         $("#sources-dialog").close();
+        return loadData(true);
+      }
+      if (t.id === "btn-reload-help") {
+        $("#help-dialog").close();
         return loadData(true);
       }
       if (t.id === "btn-unhide-all") {

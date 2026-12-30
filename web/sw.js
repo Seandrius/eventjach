@@ -1,4 +1,4 @@
-const CACHE = "eventjach-v3-2";
+const CACHE = "eventjach-v3-3";
 const STATIC_ASSETS = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icon-192.png"];
 
 self.addEventListener("install", (event) => {
