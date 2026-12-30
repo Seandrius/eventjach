@@ -1034,13 +1034,22 @@
   function openSourcesDialog() {
     const rows = (state.meta.sources || [])
       .map(
-        (s) => `
+        (s) => {
+          const badgeCls =
+            s.status === "ok"
+              ? "badge-st-abierta"
+              : s.status === "cached"
+              ? "badge-st-proxima"
+              : "badge-st-agotada";
+          const label = s.status === "cached" ? "CONSERVADO" : s.status.toUpperCase();
+          return `
         <tr>
           <td><strong>${esc(s.name)}</strong></td>
-          <td><span class="badge ${s.status === "ok" ? "badge-st-abierta" : "badge-st-agotada"}">${esc(s.status.toUpperCase())}</span></td>
+          <td><span class="badge ${badgeCls}" title="${esc(s.error || "")}">${esc(label)}</span></td>
           <td>${s.raw_count}</td>
         </tr>
-      `
+      `;
+        }
       )
       .join("");
 

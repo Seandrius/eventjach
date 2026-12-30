@@ -1,25 +1,27 @@
 {
-  "generated_at": "2026-12-28T18:25:26-03:00",
+  "generated_at": "2026-12-30T20:23:50-03:00",
   "stats": {
-    "total": 280,
+    "total": 310,
     "by_category": {
       "deportivo": 33,
       "cine": 8,
-      "teatro": 35,
-      "recital": 166,
-      "eventos": 38
+      "teatro": 41,
+      "recital": 173,
+      "eventos": 55
     },
     "by_zone": {
-      "CABA": 247,
+      "CABA": 275,
       "AMBA / Zona Norte": 8,
-      "Interior": 25
+      "Interior": 27
     },
     "by_status": {
-      "abierta": 252,
-      "libre": 18,
+      "libre": 36,
+      "abierta": 264,
       "proxima": 10
     },
-    "sources_ok": 14,
+    "sources_ok": 16,
+    "sources_live": 16,
+    "sources_cached": 0,
     "sources_total": 16
   },
   "sources": [
@@ -69,7 +71,7 @@
       "id": "konex",
       "name": "Ciudad Cultural Konex",
       "status": "ok",
-      "raw_count": 16,
+      "raw_count": 19,
       "error": ""
     },
     {
@@ -90,14 +92,28 @@
       "id": "indiehoy",
       "name": "IndieHoy Agenda",
       "status": "ok",
-      "raw_count": 144,
+      "raw_count": 149,
       "error": ""
     },
     {
       "id": "microteatro",
       "name": "Microteatro BA",
       "status": "ok",
-      "raw_count": 0,
+      "raw_count": 6,
+      "error": ""
+    },
+    {
+      "id": "mnba",
+      "name": "Museo Nacional de Bellas Artes",
+      "status": "ok",
+      "raw_count": 6,
+      "error": ""
+    },
+    {
+      "id": "palaciolibertad",
+      "name": "Palacio Libertad (CCK)",
+      "status": "ok",
+      "raw_count": 12,
       "error": ""
     },
     {
@@ -120,20 +136,6 @@
       "status": "ok",
       "raw_count": 0,
       "error": ""
-    },
-    {
-      "id": "mnba",
-      "name": "Museo Nacional de Bellas Artes",
-      "status": "error",
-      "raw_count": 0,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "palaciolibertad",
-      "name": "Palacio Libertad (CCK)",
-      "status": "error",
-      "raw_count": 0,
-      "error": "HTTP Error 403: Forbidden"
     }
   ]
 }

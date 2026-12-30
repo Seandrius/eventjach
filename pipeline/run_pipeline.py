@@ -30,24 +30,28 @@ EVENTS_OUT = WEB_DATA_DIR / "events.json"
 REPORT_OUT = WEB_DATA_DIR / "sources_report.json"
 
 
-def load_previous_first_seen() -> dict[str, str]:
+def load_previous_state() -> tuple[dict[str, str], dict[str, list[dict[str, Any]]]]:
     if not EVENTS_OUT.exists():
-        return {}
+        return {}, {}
     try:
         prev = json.loads(EVENTS_OUT.read_text(encoding="utf-8"))
-        return {
-            e["id"]: e["first_seen"]
-            for e in prev.get("events", [])
-            if e.get("id") and e.get("first_seen")
-        }
+        first_seen: dict[str, str] = {}
+        by_source: dict[str, list[dict[str, Any]]] = {}
+        for e in prev.get("events", []):
+            if e.get("id") and e.get("first_seen"):
+                first_seen[e["id"]] = e["first_seen"]
+            src = e.get("source")
+            if src:
+                by_source.setdefault(src, []).append(e)
+        return first_seen, by_source
     except Exception:
-        return {}
+        return {}, {}
 
 
 def run(offline: bool = False) -> dict[str, Any]:
     today = date.today()
     now_iso = datetime.now().astimezone().isoformat(timespec="seconds")
-    previous_first_seen = load_previous_first_seen()
+    previous_first_seen, previous_by_source = load_previous_state()
 
     raw_events: list[dict[str, Any]] = []
     sources_report: list[dict[str, Any]] = []
@@ -83,13 +87,28 @@ def run(offline: bool = False) -> dict[str, Any]:
                         "error": "",
                     })
                 except Exception as exc:
-                    sources_report.append({
-                        "id": src_id,
-                        "name": src_name,
-                        "status": "error",
-                        "raw_count": 0,
-                        "error": str(exc)[:160],
-                    })
+                    # Si la fuente falla (ej. 403 en GitHub Actions para .gob.ar), conservar sus eventos vigentes previos
+                    cached_prev = [
+                        ev for ev in previous_by_source.get(src_id, [])
+                        if (ev.get("end_date") or ev.get("start_date") or "") >= today.isoformat()
+                    ]
+                    if cached_prev:
+                        raw_events.extend(cached_prev)
+                        sources_report.append({
+                            "id": src_id,
+                            "name": src_name,
+                            "status": "cached",
+                            "raw_count": len(cached_prev),
+                            "error": f"Conservados de corrida previa ({str(exc)[:100]})",
+                        })
+                    else:
+                        sources_report.append({
+                            "id": src_id,
+                            "name": src_name,
+                            "status": "error",
+                            "raw_count": 0,
+                            "error": str(exc)[:160],
+                        })
     else:
         for src_id, src_name, _ in ALL_COLLECTORS:
             sources_report.append({
@@ -119,7 +138,7 @@ def run(offline: bool = False) -> dict[str, Any]:
         by_zone[ev["zone"]] = by_zone.get(ev["zone"], 0) + 1
         by_status[ev["ticket_status"]] = by_status.get(ev["ticket_status"], 0) + 1
 
-    sources_report.sort(key=lambda s: (0 if s["status"] == "ok" else 1, s["name"]))
+    sources_report.sort(key=lambda s: (0 if s["status"] == "ok" else (1 if s["status"] == "cached" else 2), s["name"]))
 
     payload = {
         "schema_version": "3.0",
@@ -137,7 +156,9 @@ def run(offline: bool = False) -> dict[str, Any]:
             "by_category": by_cat,
             "by_zone": by_zone,
             "by_status": by_status,
-            "sources_ok": sum(1 for s in sources_report if s["status"] == "ok"),
+            "sources_ok": sum(1 for s in sources_report if s["status"] in ("ok", "cached")),
+            "sources_live": sum(1 for s in sources_report if s["status"] == "ok"),
+            "sources_cached": sum(1 for s in sources_report if s["status"] == "cached"),
             "sources_total": len(sources_report),
         },
         "sources": sources_report,

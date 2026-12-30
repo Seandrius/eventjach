@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-28T18:25:26-03:00",
-  "reference_date": "2026-12-28",
+  "generated_at": "2026-12-30T20:23:50-03:00",
+  "reference_date": "2026-12-30",
   "horizon_days": 186,
   "reference_location": {
     "label": "Caballito, CABA",
@@ -56,25 +56,27 @@
     }
   },
   "stats": {
-    "total": 280,
+    "total": 310,
     "by_category": {
       "deportivo": 33,
       "cine": 8,
-      "teatro": 35,
-      "recital": 166,
-      "eventos": 38
+      "teatro": 41,
+      "recital": 173,
+      "eventos": 55
     },
     "by_zone": {
-      "CABA": 247,
+      "CABA": 275,
       "AMBA / Zona Norte": 8,
-      "Interior": 25
+      "Interior": 27
     },
     "by_status": {
-      "abierta": 252,
-      "libre": 18,
+      "libre": 36,
+      "abierta": 264,
       "proxima": 10
     },
-    "sources_ok": 14,
+    "sources_ok": 16,
+    "sources_live": 16,
+    "sources_cached": 0,
     "sources_total": 16
   },
   "sources": [
@@ -124,7 +126,7 @@
       "id": "konex",
       "name": "Ciudad Cultural Konex",
       "status": "ok",
-      "raw_count": 16,
+      "raw_count": 19,
       "error": ""
     },
     {
@@ -145,14 +147,28 @@
       "id": "indiehoy",
       "name": "IndieHoy Agenda",
       "status": "ok",
-      "raw_count": 144,
+      "raw_count": 149,
       "error": ""
     },
     {
       "id": "microteatro",
       "name": "Microteatro BA",
       "status": "ok",
-      "raw_count": 0,
+      "raw_count": 6,
+      "error": ""
+    },
+    {
+      "id": "mnba",
+      "name": "Museo Nacional de Bellas Artes",
+      "status": "ok",
+      "raw_count": 6,
+      "error": ""
+    },
+    {
+      "id": "palaciolibertad",
+      "name": "Palacio Libertad (CCK)",
+      "status": "ok",
+      "raw_count": 12,
       "error": ""
     },
     {
@@ -175,23 +191,219 @@
       "status": "ok",
       "raw_count": 0,
       "error": ""
-    },
-    {
-      "id": "mnba",
-      "name": "Museo Nacional de Bellas Artes",
-      "status": "error",
-      "raw_count": 0,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "palaciolibertad",
-      "name": "Palacio Libertad (CCK)",
-      "status": "error",
-      "raw_count": 0,
-      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "events": [
+    {
+      "id": "eve-leandro-katz-la-noche-y-las-palabras-260909",
+      "title": "Leandro Katz. La noche y las palabras",
+      "category": "eventos",
+      "subcategory": "exposicion",
+      "subcategory_label": "Exposiciones / Museos",
+      "tags": [
+        "Museo",
+        "Artes visuales",
+        "Gratis"
+      ],
+      "start_date": "2026-09-09",
+      "end_date": "2027-01-17",
+      "date_label": "Del 9 de septiembre de 2026 al 17 de enero de 2027",
+      "is_long_running": true,
+      "venue": "Museo Nacional de Bellas Artes (Av. del Libertador 1473, Recoleta)",
+      "neighborhood": "Recoleta",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.584,
+      "lng": -58.393,
+      "distance_km": 5.5,
+      "geo_precision": "venue",
+      "price_label": "Entrada libre y gratuita (residentes)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "La primera exposición antológica del artista en un museo argentino reúne instalaciones, fotografías, grabados y películas de diversas series.",
+      "url": "https://www.bellasartes.gob.ar/exhibiciones/leandro-katz/",
+      "source": "mnba",
+      "source_label": "MNBA",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-goya-en-buenos-aires-tapices-de-las--260922",
+      "title": "Goya en Buenos Aires. Tapices de las Colecciones Reales de España",
+      "category": "eventos",
+      "subcategory": "exposicion",
+      "subcategory_label": "Exposiciones / Museos",
+      "tags": [
+        "Museo",
+        "Artes visuales",
+        "Gratis"
+      ],
+      "start_date": "2026-09-22",
+      "end_date": "2027-01-17",
+      "date_label": "Del 22 de septiembre de 2026 al 17 de enero de 2027",
+      "is_long_running": true,
+      "venue": "Museo Nacional de Bellas Artes (Av. del Libertador 1473, Recoleta)",
+      "neighborhood": "Recoleta",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.584,
+      "lng": -58.393,
+      "distance_km": 5.5,
+      "geo_precision": "venue",
+      "price_label": "Entrada libre y gratuita (residentes)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Dos piezas de gran formato diseñadas por el célebre pintor aragonés se exhiben en diálogo con la colección institucional.",
+      "url": "https://www.bellasartes.gob.ar/exhibiciones/tapices-goya/",
+      "source": "mnba",
+      "source_label": "MNBA",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-susana-rodriguez-historia-intima-261021",
+      "title": "Susana Rodríguez. Historia íntima",
+      "category": "eventos",
+      "subcategory": "exposicion",
+      "subcategory_label": "Exposiciones / Museos",
+      "tags": [
+        "Museo",
+        "Artes visuales",
+        "Gratis"
+      ],
+      "start_date": "2026-10-21",
+      "end_date": "2027-01-24",
+      "date_label": "Del 21 de octubre de 2026 al 24 de enero de 2027",
+      "is_long_running": true,
+      "venue": "Museo Nacional de Bellas Artes (Av. del Libertador 1473, Recoleta)",
+      "neighborhood": "Recoleta",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.584,
+      "lng": -58.393,
+      "distance_km": 5.5,
+      "geo_precision": "venue",
+      "price_label": "Entrada libre y gratuita (residentes)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "La primera exposición en el Museo de la artista argentina presenta cerca de 40 grabados, dibujos y collages.",
+      "url": "https://www.bellasartes.gob.ar/exhibiciones/susana-rodriguez-historia-intima/",
+      "source": "mnba",
+      "source_label": "MNBA",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-romulo-maccio-la-pintura-como-destin-261107",
+      "title": "Rómulo Macciò. La pintura como destino. Obras 1960-2016",
+      "category": "eventos",
+      "subcategory": "exposicion",
+      "subcategory_label": "Exposiciones / Museos",
+      "tags": [
+        "Museo",
+        "Artes visuales",
+        "Gratis"
+      ],
+      "start_date": "2026-11-07",
+      "end_date": "2027-02-14",
+      "date_label": "Del 7 de noviembre de 2026 al 14 de febrero de 2027",
+      "is_long_running": true,
+      "venue": "Museo Nacional de Bellas Artes (Av. del Libertador 1473, Recoleta)",
+      "neighborhood": "Recoleta",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.584,
+      "lng": -58.393,
+      "distance_km": 5.5,
+      "geo_precision": "venue",
+      "price_label": "Entrada libre y gratuita (residentes)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "La muestra reúne más de 50 trabajos del artista argentino en el Pabellón de exposiciones temporarias.",
+      "url": "https://www.bellasartes.gob.ar/exhibiciones/romulo-maccio/",
+      "source": "mnba",
+      "source_label": "MNBA",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-madonna-de-san-salvi-la-expansion-de-261204",
+      "title": "Madonna de San Salvi. La expansión de una imagen del Renacimiento",
+      "category": "eventos",
+      "subcategory": "exposicion",
+      "subcategory_label": "Exposiciones / Museos",
+      "tags": [
+        "Museo",
+        "Artes visuales",
+        "Gratis"
+      ],
+      "start_date": "2026-12-04",
+      "end_date": "2027-05-30",
+      "date_label": "Del 4 de diciembre de 2026 al 30 de mayo de 2027",
+      "is_long_running": true,
+      "venue": "Museo Nacional de Bellas Artes (Av. del Libertador 1473, Recoleta)",
+      "neighborhood": "Recoleta",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.584,
+      "lng": -58.393,
+      "distance_km": 5.5,
+      "geo_precision": "venue",
+      "price_label": "Entrada libre y gratuita (residentes)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Se presenta en la planta baja una obra excepcional del siglo XVI, cedida en comodato por el Archivo General de la Nación.",
+      "url": "https://www.bellasartes.gob.ar/exhibiciones/madonna-san-salvi/",
+      "source": "mnba",
+      "source_label": "MNBA",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-premio-nacional-a-la-trayectoria-art-261211",
+      "title": "Premio Nacional a la Trayectoria Artística",
+      "category": "eventos",
+      "subcategory": "exposicion",
+      "subcategory_label": "Exposiciones / Museos",
+      "tags": [
+        "Museo",
+        "Artes visuales",
+        "Gratis"
+      ],
+      "start_date": "2026-12-11",
+      "end_date": "2027-03-07",
+      "date_label": "Del 11 de diciembre de 2026 al 7 de marzo de 2027",
+      "is_long_running": true,
+      "venue": "Museo Nacional de Bellas Artes (Av. del Libertador 1473, Recoleta)",
+      "neighborhood": "Recoleta",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.584,
+      "lng": -58.393,
+      "distance_km": 5.5,
+      "geo_precision": "venue",
+      "price_label": "Entrada libre y gratuita (residentes)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Se exhiben las obras de los 16 artistas reconocidos en esta doble edición, correspondiente a 2024 y 2026.",
+      "url": "https://www.bellasartes.gob.ar/exhibiciones/premios-trayectoria-2026/",
+      "source": "mnba",
+      "source_label": "MNBA",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
     {
       "id": "tea-paseo-la-plaza-cartelera-2027",
       "title": "Cartelera Paseo La Plaza (Salas Picasso, Neruda y Stand-Up Off)",
@@ -224,7 +436,7 @@
       "source": "curated",
       "source_label": "Verificado · Paseo La Plaza",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -259,7 +471,7 @@
       "source": "curated",
       "source_label": "Verificado · CCSM",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -294,7 +506,7 @@
       "source": "curated",
       "source_label": "Verificado · MuseosBA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -329,7 +541,7 @@
       "source": "curated",
       "source_label": "Verificado · Museo Moderno",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -364,7 +576,7 @@
       "source": "curated",
       "source_label": "Verificado · Alternativa",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -399,7 +611,7 @@
       "source": "curated",
       "source_label": "Verificado · CNB",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -434,7 +646,7 @@
       "source": "curated",
       "source_label": "Verificado · Cultura Nación",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -469,7 +681,7 @@
       "source": "curated",
       "source_label": "Verificado · Alternativa",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -504,7 +716,7 @@
       "source": "curated",
       "source_label": "Verificado · Timbre 4",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -538,7 +750,7 @@
       "source": "curated",
       "source_label": "Verificado · Alternativa",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -574,7 +786,7 @@
       "source": "curated",
       "source_label": "Verificado · MALBA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -609,11 +821,11 @@
       "source": "curated",
       "source_label": "Verificado · La Tangente",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "rec-la-bomba-de-tiempo-261228",
+      "id": "rec-la-bomba-de-tiempo-261230",
       "title": "La Bomba de Tiempo",
       "category": "recital",
       "subcategory": "salas",
@@ -622,8 +834,8 @@
         "Konex",
         "Música"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-02-26",
+      "start_date": "2026-12-30",
+      "end_date": "2027-02-28",
       "date_label": "Todos los lunes 20 hs",
       "is_long_running": true,
       "venue": "Ciudad Cultural Konex (Sarmiento 3131, Abasto)",
@@ -642,46 +854,216 @@
       "url": "https://entradas.cckonex.org/list/la_bomba_de_tiempo",
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "rec-bebop-big-band-lunes-de-diciembre-261228",
-      "title": "Bebop Big Band | Lunes de diciembre",
-      "category": "recital",
-      "subcategory": "jazz_autor",
-      "subcategory_label": "Jazz / Autor",
+      "id": "tea-golpe-de-suerte-261230",
+      "title": "Golpe De Suerte",
+      "category": "teatro",
+      "subcategory": "off",
+      "subcategory_label": "Off / Independiente",
       "tags": [
-        "Jazz / Soul",
-        "Palermo"
+        "Microteatro (15 min)",
+        "Villa Crespo"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "date_label": "Lun 28 dic 2026",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "date_label": "Mié 30 dic 2026",
       "is_long_running": false,
-      "venue": "Bebop Club (Uriarte 1658, Palermo)",
-      "neighborhood": "Palermo",
+      "venue": "Microteatro Buenos Aires (Serrano 1139, Villa Crespo)",
+      "neighborhood": "Villa Crespo",
       "province": "CABA",
       "zone": "CABA",
-      "lat": -34.588,
-      "lng": -58.4293,
-      "distance_km": 3.5,
+      "lat": -34.5931,
+      "lng": -58.4375,
+      "distance_km": 2.8,
       "geo_precision": "venue",
-      "price_label": "Entradas en ticketera Bebop",
+      "price_label": "Entradas online oficiales",
       "is_free": false,
       "ticket_status": "abierta",
       "sale_opens": "",
-      "description": "Show en vivo en Bebop Club, club referente de jazz, soul y música de autor en Palermo.",
-      "url": "https://ticketera.bebopclub.com.ar/evento/e13a831d-67fa-4b0a-b870-b444d9dd785f",
-      "source": "bebopclub",
-      "source_label": "Bebop Club",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "description": "Obra en cartel en Microteatro BA (1 función cargadas en ticketera oficial).",
+      "url": "https://entradas.microteatro.com.ar/",
+      "source": "microteatro",
+      "source_label": "Microteatro BA",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-aislados-el-podcast-con-publico-261228",
+      "id": "tea-la-noche-de-magali-261230",
+      "title": "La Noche De Magali",
+      "category": "teatro",
+      "subcategory": "off",
+      "subcategory_label": "Off / Independiente",
+      "tags": [
+        "Microteatro (15 min)",
+        "Villa Crespo"
+      ],
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "date_label": "Mié 30 dic 2026",
+      "is_long_running": false,
+      "venue": "Microteatro Buenos Aires (Serrano 1139, Villa Crespo)",
+      "neighborhood": "Villa Crespo",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.5931,
+      "lng": -58.4375,
+      "distance_km": 2.8,
+      "geo_precision": "venue",
+      "price_label": "Entradas online oficiales",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Obra en cartel en Microteatro BA (1 función cargadas en ticketera oficial).",
+      "url": "https://entradas.microteatro.com.ar/",
+      "source": "microteatro",
+      "source_label": "Microteatro BA",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "tea-la-vida-de-al-lado-261230",
+      "title": "La Vida De Al Lado",
+      "category": "teatro",
+      "subcategory": "off",
+      "subcategory_label": "Off / Independiente",
+      "tags": [
+        "Microteatro (15 min)",
+        "Villa Crespo"
+      ],
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "date_label": "Mié 30 dic 2026",
+      "is_long_running": false,
+      "venue": "Microteatro Buenos Aires (Serrano 1139, Villa Crespo)",
+      "neighborhood": "Villa Crespo",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.5931,
+      "lng": -58.4375,
+      "distance_km": 2.8,
+      "geo_precision": "venue",
+      "price_label": "Entradas online oficiales",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Obra en cartel en Microteatro BA (1 función cargadas en ticketera oficial).",
+      "url": "https://entradas.microteatro.com.ar/",
+      "source": "microteatro",
+      "source_label": "Microteatro BA",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "tea-malviajeras-261230",
+      "title": "Malviajeras",
+      "category": "teatro",
+      "subcategory": "off",
+      "subcategory_label": "Off / Independiente",
+      "tags": [
+        "Microteatro (15 min)",
+        "Villa Crespo"
+      ],
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "date_label": "Mié 30 dic 2026",
+      "is_long_running": false,
+      "venue": "Microteatro Buenos Aires (Serrano 1139, Villa Crespo)",
+      "neighborhood": "Villa Crespo",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.5931,
+      "lng": -58.4375,
+      "distance_km": 2.8,
+      "geo_precision": "venue",
+      "price_label": "Entradas online oficiales",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Obra en cartel en Microteatro BA (1 función cargadas en ticketera oficial).",
+      "url": "https://entradas.microteatro.com.ar/",
+      "source": "microteatro",
+      "source_label": "Microteatro BA",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "tea-tu-novio-me-suena-261230",
+      "title": "Tu Novio Me Suena",
+      "category": "teatro",
+      "subcategory": "off",
+      "subcategory_label": "Off / Independiente",
+      "tags": [
+        "Microteatro (15 min)",
+        "Villa Crespo"
+      ],
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "date_label": "Mié 30 dic 2026",
+      "is_long_running": false,
+      "venue": "Microteatro Buenos Aires (Serrano 1139, Villa Crespo)",
+      "neighborhood": "Villa Crespo",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.5931,
+      "lng": -58.4375,
+      "distance_km": 2.8,
+      "geo_precision": "venue",
+      "price_label": "Entradas online oficiales",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Obra en cartel en Microteatro BA (1 función cargadas en ticketera oficial).",
+      "url": "https://entradas.microteatro.com.ar/",
+      "source": "microteatro",
+      "source_label": "Microteatro BA",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "tea-karmate-el-futuro-era-esto-261230",
+      "title": "¡Karmate! El Futuro Era Esto",
+      "category": "teatro",
+      "subcategory": "off",
+      "subcategory_label": "Off / Independiente",
+      "tags": [
+        "Microteatro (15 min)",
+        "Villa Crespo"
+      ],
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "date_label": "Mié 30 dic 2026",
+      "is_long_running": false,
+      "venue": "Microteatro Buenos Aires (Serrano 1139, Villa Crespo)",
+      "neighborhood": "Villa Crespo",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.5931,
+      "lng": -58.4375,
+      "distance_km": 2.8,
+      "geo_precision": "venue",
+      "price_label": "Entradas online oficiales",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Obra en cartel en Microteatro BA (1 función cargadas en ticketera oficial).",
+      "url": "https://entradas.microteatro.com.ar/",
+      "source": "microteatro",
+      "source_label": "Microteatro BA",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "tea-aislados-el-podcast-con-publico-261230",
       "title": "Aislados El Podcast – Con público",
       "category": "teatro",
       "subcategory": "performance",
@@ -690,8 +1072,8 @@
         "Chacarerean",
         "Palermo"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Consultar funciones",
       "is_long_running": true,
       "venue": "Chacarerean Teatre (Nicaragua 5565, Palermo)",
@@ -710,12 +1092,12 @@
       "url": "https://chacarereanteatre.com.ar/news/aislados-el-podcast-con-publico/",
       "source": "chacarerean",
       "source_label": "Chacarerean Teatre",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-el-amateur-segunda-vuelta-261228",
+      "id": "tea-el-amateur-segunda-vuelta-261230",
       "title": "El amateur, segunda vuelta!",
       "category": "teatro",
       "subcategory": "off",
@@ -724,8 +1106,8 @@
         "Chacarerean",
         "Palermo"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Consultar funciones",
       "is_long_running": true,
       "venue": "Chacarerean Teatre (Nicaragua 5565, Palermo)",
@@ -744,12 +1126,12 @@
       "url": "https://chacarereanteatre.com.ar/news/el-amateur-segunda-vuelta/",
       "source": "chacarerean",
       "source_label": "Chacarerean Teatre",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-juan-barraza-deslices-y-desmanes-261228",
+      "id": "tea-juan-barraza-deslices-y-desmanes-261230",
       "title": "Juan Barraza. DESLICES Y DESMANES",
       "category": "teatro",
       "subcategory": "off",
@@ -758,8 +1140,8 @@
         "Chacarerean",
         "Palermo"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Consultar funciones",
       "is_long_running": true,
       "venue": "Chacarerean Teatre (Nicaragua 5565, Palermo)",
@@ -778,12 +1160,12 @@
       "url": "https://chacarereanteatre.com.ar/news/juan-barraza-deslices-y-desmanes/",
       "source": "chacarerean",
       "source_label": "Chacarerean Teatre",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-laura-gutman-en-vivo-en-buenos-aires-261228",
+      "id": "tea-laura-gutman-en-vivo-en-buenos-aires-261230",
       "title": "LAURA GUTMAN EN VIVO EN BUENOS AIRES",
       "category": "teatro",
       "subcategory": "off",
@@ -792,8 +1174,8 @@
         "Chacarerean",
         "Palermo"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Consultar funciones",
       "is_long_running": true,
       "venue": "Chacarerean Teatre (Nicaragua 5565, Palermo)",
@@ -812,12 +1194,12 @@
       "url": "https://chacarereanteatre.com.ar/news/laura-gutman-en-vivo-en-buenos-aires/",
       "source": "chacarerean",
       "source_label": "Chacarerean Teatre",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-nico-fernandez-miranda-hackea-tu-cer-261228",
+      "id": "tea-nico-fernandez-miranda-hackea-tu-cer-261230",
       "title": "NICO FERNANDEZ MIRANDA . HACKEA TU CEREBRO",
       "category": "teatro",
       "subcategory": "off",
@@ -826,8 +1208,8 @@
         "Chacarerean",
         "Palermo"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Consultar funciones",
       "is_long_running": true,
       "venue": "Chacarerean Teatre (Nicaragua 5565, Palermo)",
@@ -846,12 +1228,12 @@
       "url": "https://chacarereanteatre.com.ar/news/nico-fernandez-miranda-hackea-tu-cerebro/",
       "source": "chacarerean",
       "source_label": "Chacarerean Teatre",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-amaru-teatro-picadero-261228",
+      "id": "tea-amaru-teatro-picadero-261230",
       "title": "Amaru (Teatro Picadero)",
       "category": "teatro",
       "subcategory": "comercial",
@@ -860,8 +1242,8 @@
         "Teatro Picadero",
         "Plateanet"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Funciones semanales",
       "is_long_running": true,
       "venue": "Teatro Picadero (Pje. Santos Discépolo 1857, Balvanera)",
@@ -880,12 +1262,12 @@
       "url": "https://www.teatropicadero.com.ar/obra/amaru/",
       "source": "teatropicadero",
       "source_label": "Teatro Picadero",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-ambiente-teatro-picadero-261228",
+      "id": "tea-ambiente-teatro-picadero-261230",
       "title": "Ambiente (Teatro Picadero)",
       "category": "teatro",
       "subcategory": "comercial",
@@ -894,8 +1276,8 @@
         "Teatro Picadero",
         "Plateanet"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Funciones semanales",
       "is_long_running": true,
       "venue": "Teatro Picadero (Pje. Santos Discépolo 1857, Balvanera)",
@@ -914,12 +1296,12 @@
       "url": "https://www.teatropicadero.com.ar/obra/ambiente/",
       "source": "teatropicadero",
       "source_label": "Teatro Picadero",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-bardo-teatro-picadero-261228",
+      "id": "tea-bardo-teatro-picadero-261230",
       "title": "Bardo (Teatro Picadero)",
       "category": "teatro",
       "subcategory": "comercial",
@@ -928,8 +1310,8 @@
         "Teatro Picadero",
         "Plateanet"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Funciones semanales",
       "is_long_running": true,
       "venue": "Teatro Picadero (Pje. Santos Discépolo 1857, Balvanera)",
@@ -948,12 +1330,12 @@
       "url": "https://www.teatropicadero.com.ar/obra/bardo/",
       "source": "teatropicadero",
       "source_label": "Teatro Picadero",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-el-brote-teatro-picadero-261228",
+      "id": "tea-el-brote-teatro-picadero-261230",
       "title": "El Brote (Teatro Picadero)",
       "category": "teatro",
       "subcategory": "comercial",
@@ -962,8 +1344,8 @@
         "Teatro Picadero",
         "Plateanet"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Funciones semanales",
       "is_long_running": true,
       "venue": "Teatro Picadero (Pje. Santos Discépolo 1857, Balvanera)",
@@ -982,12 +1364,12 @@
       "url": "https://www.teatropicadero.com.ar/obra/el-brote/",
       "source": "teatropicadero",
       "source_label": "Teatro Picadero",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-el-estado-de-la-union-teatro-picader-261228",
+      "id": "tea-el-estado-de-la-union-teatro-picader-261230",
       "title": "El Estado de la Unión (Teatro Picadero)",
       "category": "teatro",
       "subcategory": "comercial",
@@ -996,8 +1378,8 @@
         "Teatro Picadero",
         "Plateanet"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Funciones semanales",
       "is_long_running": true,
       "venue": "Teatro Picadero (Pje. Santos Discépolo 1857, Balvanera)",
@@ -1016,12 +1398,12 @@
       "url": "https://www.teatropicadero.com.ar/obra/estado-union/",
       "source": "teatropicadero",
       "source_label": "Teatro Picadero",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-el-hombre-inesperado-teatro-picadero-261228",
+      "id": "tea-el-hombre-inesperado-teatro-picadero-261230",
       "title": "El hombre inesperado (Teatro Picadero)",
       "category": "teatro",
       "subcategory": "comercial",
@@ -1030,8 +1412,8 @@
         "Teatro Picadero",
         "Plateanet"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Funciones semanales",
       "is_long_running": true,
       "venue": "Teatro Picadero (Pje. Santos Discépolo 1857, Balvanera)",
@@ -1050,12 +1432,12 @@
       "url": "https://www.teatropicadero.com.ar/obra/el-hombre-inesperado/",
       "source": "teatropicadero",
       "source_label": "Teatro Picadero",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-festival-ennio-morricone-teatro-pica-261228",
+      "id": "tea-festival-ennio-morricone-teatro-pica-261230",
       "title": "Festival Ennio Morricone (Teatro Picadero)",
       "category": "teatro",
       "subcategory": "comercial",
@@ -1064,8 +1446,8 @@
         "Teatro Picadero",
         "Plateanet"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Funciones semanales",
       "is_long_running": true,
       "venue": "Teatro Picadero (Pje. Santos Discépolo 1857, Balvanera)",
@@ -1084,12 +1466,12 @@
       "url": "https://www.teatropicadero.com.ar/obra/festival-ennio-morricone/",
       "source": "teatropicadero",
       "source_label": "Teatro Picadero",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-impro-al-2020-teatro-picadero-261228",
+      "id": "tea-impro-al-2020-teatro-picadero-261230",
       "title": "Impro al 2020.. (Teatro Picadero)",
       "category": "teatro",
       "subcategory": "comercial",
@@ -1098,8 +1480,8 @@
         "Teatro Picadero",
         "Plateanet"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Funciones semanales",
       "is_long_running": true,
       "venue": "Teatro Picadero (Pje. Santos Discépolo 1857, Balvanera)",
@@ -1118,12 +1500,12 @@
       "url": "https://www.teatropicadero.com.ar/obra/impro-al-2020/",
       "source": "teatropicadero",
       "source_label": "Teatro Picadero",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-instrucciones-para-ensenarle-a-volar-261228",
+      "id": "tea-instrucciones-para-ensenarle-a-volar-261230",
       "title": "Instrucciones para enseñarle a volar a mi Elefante Rosa (Teatro Picadero)",
       "category": "teatro",
       "subcategory": "comercial",
@@ -1132,8 +1514,8 @@
         "Teatro Picadero",
         "Plateanet"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Funciones semanales",
       "is_long_running": true,
       "venue": "Teatro Picadero (Pje. Santos Discépolo 1857, Balvanera)",
@@ -1152,12 +1534,12 @@
       "url": "https://www.teatropicadero.com.ar/obra/instrucciones-para-ensenarle-a-volar-a-mi-elefante-rosa/",
       "source": "teatropicadero",
       "source_label": "Teatro Picadero",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "tea-julieta-otero-no-me-acuerdo-las-cosa-261228",
+      "id": "tea-julieta-otero-no-me-acuerdo-las-cosa-261230",
       "title": "Julieta Otero- No me acuerdo las cosas. (Teatro Picadero)",
       "category": "teatro",
       "subcategory": "comercial",
@@ -1166,8 +1548,8 @@
         "Teatro Picadero",
         "Plateanet"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-29",
       "date_label": "En cartel · Funciones semanales",
       "is_long_running": true,
       "venue": "Teatro Picadero (Pje. Santos Discépolo 1857, Balvanera)",
@@ -1186,12 +1568,12 @@
       "url": "https://www.teatropicadero.com.ar/obra/julieta-otero-no-me-acuerdo-las-cosas/",
       "source": "teatropicadero",
       "source_label": "Teatro Picadero",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-estos-son-todos-los-28-conciertos-de-261228",
+      "id": "eve-estos-son-todos-los-28-conciertos-de-261230",
       "title": "Estos son todos los 28 conciertos de 2026 en Buenos Aires que no podés dejar pasar",
       "category": "eventos",
       "subcategory": "especial",
@@ -1200,8 +1582,8 @@
         "Guía Baires Secreta",
         "CABA"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-07",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-09",
       "date_label": "Selección editorial vigente",
       "is_long_running": false,
       "venue": "Varias sedes, CABA",
@@ -1220,12 +1602,12 @@
       "url": "https://bairessecreta.com/conciertos-buenos-aires/",
       "source": "bairessecreta",
       "source_label": "Buenos Aires Secreta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-navidad-gratis-en-buenos-aires-orque-261228",
+      "id": "eve-navidad-gratis-en-buenos-aires-orque-261230",
       "title": "Navidad gratis en Buenos Aires: orquesta en vivo, coro gospel, talleres, descuentos y fotos con Papá Noel en estos dos shoppings porteños",
       "category": "eventos",
       "subcategory": "especial",
@@ -1234,8 +1616,8 @@
         "Guía Baires Secreta",
         "CABA"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-07",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-09",
       "date_label": "Selección editorial vigente",
       "is_long_running": false,
       "venue": "Varias sedes, CABA",
@@ -1254,12 +1636,12 @@
       "url": "https://bairessecreta.com/planes-navidad-gratis-shoppings-buenos-aires/",
       "source": "bairessecreta",
       "source_label": "Buenos Aires Secreta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-obras-de-teatro-en-buenos-aires-las--261228",
+      "id": "eve-obras-de-teatro-en-buenos-aires-las--261230",
       "title": "Obras de teatro en Buenos Aires: las 56 obras imperdibles de la cartelera este 2026",
       "category": "eventos",
       "subcategory": "especial",
@@ -1268,8 +1650,8 @@
         "Guía Baires Secreta",
         "CABA"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-07",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-09",
       "date_label": "Selección editorial vigente",
       "is_long_running": false,
       "venue": "Varias sedes, CABA",
@@ -1288,13 +1670,13 @@
       "url": "https://bairessecreta.com/mejores-obras-teatro-buenos-aires/",
       "source": "bairessecreta",
       "source_label": "Buenos Aires Secreta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-tus-16-planes-para-este-fin-de-seman-261228",
-      "title": "Tus 16 planes para este fin de semana del 31 de diciembre al 3 de enero en Buenos Aires: ferias, conciertos y experiencias",
+      "id": "eve-tus-18-planes-para-este-fin-de-seman-261230",
+      "title": "Tus 18 planes para este fin de semana del 31 de diciembre al 3 de enero en Buenos Aires: ferias, conciertos y experiencias",
       "category": "eventos",
       "subcategory": "especial",
       "subcategory_label": "Charlas / Especiales",
@@ -1302,8 +1684,8 @@
         "Guía Baires Secreta",
         "CABA"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-07",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-09",
       "date_label": "Selección editorial vigente",
       "is_long_running": false,
       "venue": "Varias sedes, CABA",
@@ -1322,12 +1704,12 @@
       "url": "https://bairessecreta.com/planes-para-este-fin-de-semana/",
       "source": "bairessecreta",
       "source_label": "Buenos Aires Secreta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "cin-cine-mudo-en-malba-puertos-261228",
+      "id": "cin-cine-mudo-en-malba-puertos-261230",
       "title": "Cine mudo en Malba Puertos",
       "category": "cine",
       "subcategory": "festivales_cine",
@@ -1336,9 +1718,9 @@
         "Festival",
         "Palermo"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-15",
-      "date_label": "28 dic 2026 – 15 ene 2027",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-17",
+      "date_label": "30 dic 2026 – 17 ene 2027",
       "is_long_running": true,
       "venue": "MALBA Cine (Palermo)",
       "neighborhood": "Palermo",
@@ -1356,12 +1738,12 @@
       "url": "https://agendadecine.com/ciclos-y-festivales/cine-mudo-en-malba-puertos",
       "source": "agendadecine",
       "source_label": "Agenda de Cine",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-museo-participativo-prohibido-no-toc-261228",
+      "id": "eve-museo-participativo-prohibido-no-toc-261230",
       "title": "Museo Participativo Prohibido No Tocar",
       "category": "eventos",
       "subcategory": "exposicion",
@@ -1371,8 +1753,8 @@
         "Recoleta",
         "Gratis"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "date_label": "Martes a domingos",
       "is_long_running": false,
       "venue": "Centro Cultural Recoleta (Junín 1930, Recoleta)",
@@ -1391,12 +1773,12 @@
       "url": "http://centroculturalrecoleta.org/agenda/museo-participativo-prohibido-no-tocar",
       "source": "ccrecoleta",
       "source_label": "CC Recoleta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-sala-abierta-261228",
+      "id": "eve-sala-abierta-261230",
       "title": "Sala Abierta",
       "category": "eventos",
       "subcategory": "exposicion",
@@ -1406,8 +1788,8 @@
         "Recoleta",
         "Gratis"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "date_label": "Mar. a dom.",
       "is_long_running": false,
       "venue": "Centro Cultural Recoleta (Junín 1930, Recoleta)",
@@ -1426,12 +1808,12 @@
       "url": "http://centroculturalrecoleta.org/agenda/sala-abierta",
       "source": "ccrecoleta",
       "source_label": "CC Recoleta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-sala-de-dibujo-261228",
+      "id": "eve-sala-de-dibujo-261230",
       "title": "Sala de dibujo",
       "category": "eventos",
       "subcategory": "exposicion",
@@ -1441,8 +1823,8 @@
         "Recoleta",
         "Gratis"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "date_label": "Mar. a dom.",
       "is_long_running": false,
       "venue": "Centro Cultural Recoleta (Junín 1930, Recoleta)",
@@ -1461,12 +1843,12 @@
       "url": "http://centroculturalrecoleta.org/agenda/sala-de-dibujo",
       "source": "ccrecoleta",
       "source_label": "CC Recoleta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-sala-de-entrenamiento-libre-261228",
+      "id": "eve-sala-de-entrenamiento-libre-261230",
       "title": "Sala de entrenamiento libre",
       "category": "eventos",
       "subcategory": "exposicion",
@@ -1476,8 +1858,8 @@
         "Recoleta",
         "Gratis"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "date_label": "Mar. a dom.",
       "is_long_running": false,
       "venue": "Centro Cultural Recoleta (Junín 1930, Recoleta)",
@@ -1496,12 +1878,12 @@
       "url": "http://centroculturalrecoleta.org/agenda/sala-de-entrenamiento-libre",
       "source": "ccrecoleta",
       "source_label": "CC Recoleta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-sala-historica-261228",
+      "id": "eve-sala-historica-261230",
       "title": "Sala Histórica",
       "category": "eventos",
       "subcategory": "exposicion",
@@ -1511,8 +1893,8 @@
         "Recoleta",
         "Gratis"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "date_label": "Mar. a dom.",
       "is_long_running": false,
       "venue": "Centro Cultural Recoleta (Junín 1930, Recoleta)",
@@ -1531,12 +1913,12 @@
       "url": "http://centroculturalrecoleta.org/agenda/sala-historica",
       "source": "ccrecoleta",
       "source_label": "CC Recoleta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-slip-touch-261228",
+      "id": "eve-slip-touch-261230",
       "title": "Slip Touch",
       "category": "eventos",
       "subcategory": "exposicion",
@@ -1546,8 +1928,8 @@
         "Recoleta",
         "Gratis"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "date_label": "Mar. a dom.",
       "is_long_running": false,
       "venue": "Centro Cultural Recoleta (Junín 1930, Recoleta)",
@@ -1566,12 +1948,12 @@
       "url": "http://centroculturalrecoleta.org/agenda/slip-touch",
       "source": "ccrecoleta",
       "source_label": "CC Recoleta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-visitas-guiadas-para-instituciones-e-261228",
+      "id": "eve-visitas-guiadas-para-instituciones-e-261230",
       "title": "Visitas guiadas para instituciones educativas",
       "category": "eventos",
       "subcategory": "exposicion",
@@ -1581,8 +1963,8 @@
         "Recoleta",
         "Gratis"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "date_label": "Mar. a vie.",
       "is_long_running": false,
       "venue": "Centro Cultural Recoleta (Junín 1930, Recoleta)",
@@ -1601,12 +1983,12 @@
       "url": "http://centroculturalrecoleta.org/agenda/visitas-guiadas-para-instituciones-educativas",
       "source": "ccrecoleta",
       "source_label": "CC Recoleta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
-      "id": "eve-title-261228",
+      "id": "eve-title-261230",
       "title": "{{ title }}",
       "category": "eventos",
       "subcategory": "exposicion",
@@ -1616,8 +1998,8 @@
         "Recoleta",
         "Gratis"
       ],
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
       "date_label": "{{ date }}",
       "is_long_running": false,
       "venue": "Centro Cultural Recoleta (Junín 1930, Recoleta)",
@@ -1636,110 +2018,8 @@
       "url": "http://centroculturalrecoleta.org{{ url }}",
       "source": "ccrecoleta",
       "source_label": "CC Recoleta",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
-      "notes": ""
-    },
-    {
-      "id": "rec-secches-presenta-ellas-por-ellas-par-261229",
-      "title": "Secches presenta Ellas por ellas | Paraíso de canciones de mujeres | A dúos de piano y voz | Con LUCY PATANÉ",
-      "category": "recital",
-      "subcategory": "jazz_autor",
-      "subcategory_label": "Jazz / Autor",
-      "tags": [
-        "Jazz / Soul",
-        "Palermo"
-      ],
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "date_label": "Mar 29 dic 2026",
-      "is_long_running": false,
-      "venue": "Bebop Club (Uriarte 1658, Palermo)",
-      "neighborhood": "Palermo",
-      "province": "CABA",
-      "zone": "CABA",
-      "lat": -34.588,
-      "lng": -58.4293,
-      "distance_km": 3.5,
-      "geo_precision": "venue",
-      "price_label": "Entradas en ticketera Bebop",
-      "is_free": false,
-      "ticket_status": "abierta",
-      "sale_opens": "",
-      "description": "Show en vivo en Bebop Club, club referente de jazz, soul y música de autor en Palermo.",
-      "url": "https://ticketera.bebopclub.com.ar/evento/5b204eba-c1df-445e-a383-c41a7364a4b4",
-      "source": "bebopclub",
-      "source_label": "Bebop Club",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
-      "notes": ""
-    },
-    {
-      "id": "eve-festival-bai-bai-el-chacal-y-amigos--261229",
-      "title": "Festival BAI BAI: El Chacal y Amigos en Chapadmalal",
-      "category": "eventos",
-      "subcategory": "festival",
-      "subcategory_label": "Festivales",
-      "tags": [
-        "Festival",
-        "Música"
-      ],
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "date_label": "Mar 29 dic 2026",
-      "is_long_running": false,
-      "venue": "Ex Caracolas",
-      "neighborhood": "CABA",
-      "province": "CABA",
-      "zone": "CABA",
-      "lat": -34.6037,
-      "lng": -58.3816,
-      "distance_km": 5.3,
-      "geo_precision": "fallback",
-      "price_label": "Entradas en venta (consultar ticketera)",
-      "is_free": false,
-      "ticket_status": "abierta",
-      "sale_opens": "",
-      "description": "Fecha publicada en la agenda de IndieHoy en Ex Caracolas.",
-      "url": "https://indiehoy.com/agenda/festival-bai-bai-el-chacal-y-amigos-en-chapadmalal/",
-      "source": "indiehoy",
-      "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
-      "notes": ""
-    },
-    {
-      "id": "rec-burin-de-urquiza-giunta-de-urquiza-j-261230",
-      "title": "BURIN/DE URQUIZA - GIUNTA - DE URQUIZA | JAVIER BURIN, JUAN CRUZ DE URQUIZA, OSCAR GIUNTA Y SEBASTIÁN DE URQZUIA",
-      "category": "recital",
-      "subcategory": "jazz_autor",
-      "subcategory_label": "Jazz / Autor",
-      "tags": [
-        "Jazz / Soul",
-        "Palermo"
-      ],
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "date_label": "Mié 30 dic 2026",
-      "is_long_running": false,
-      "venue": "Bebop Club (Uriarte 1658, Palermo)",
-      "neighborhood": "Palermo",
-      "province": "CABA",
-      "zone": "CABA",
-      "lat": -34.588,
-      "lng": -58.4293,
-      "distance_km": 3.5,
-      "geo_precision": "venue",
-      "price_label": "Entradas en ticketera Bebop",
-      "is_free": false,
-      "ticket_status": "abierta",
-      "sale_opens": "",
-      "description": "Show en vivo en Bebop Club, club referente de jazz, soul y música de autor en Palermo.",
-      "url": "https://ticketera.bebopclub.com.ar/evento/13c9a4a1-067c-470e-a03c-96ad564d3f24",
-      "source": "bebopclub",
-      "source_label": "Bebop Club",
-      "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -1774,7 +2054,7 @@
       "source": "curated",
       "source_label": "Verificado · Oficial",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -1807,8 +2087,8 @@
       "url": "https://ticketera.bebopclub.com.ar/evento/c11ed231-5750-4643-a115-9120b625a466",
       "source": "bebopclub",
       "source_label": "Bebop Club",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -1841,8 +2121,8 @@
       "url": "https://ticketera.bebopclub.com.ar/evento/061a08b8-0018-44ad-aab9-68ab3cb873b3",
       "source": "bebopclub",
       "source_label": "Bebop Club",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -1875,8 +2155,8 @@
       "url": "https://indiehoy.com/agenda/festival-bai-bai-koino-yokan-en-chapadmalal/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -1909,8 +2189,8 @@
       "url": "https://ticketera.bebopclub.com.ar/evento/773c5067-5036-41f1-a4dc-ecca6040ca0c",
       "source": "bebopclub",
       "source_label": "Bebop Club",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -1945,7 +2225,41 @@
       "source": "curated",
       "source_label": "Verificado · Operador",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "rec-vale-acevedo-en-pinamar-270105",
+      "title": "Vale Acevedo en Pinamar",
+      "category": "recital",
+      "subcategory": "under",
+      "subcategory_label": "Under / Clubes",
+      "tags": [
+        "Under / Club",
+        "Refugio Pinamar"
+      ],
+      "start_date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "date_label": "Mar 5 ene 2027",
+      "is_long_running": false,
+      "venue": "Refugio Pinamar",
+      "neighborhood": "Pinamar",
+      "province": "Buenos Aires",
+      "zone": "Interior",
+      "lat": -37.1079,
+      "lng": -56.8615,
+      "distance_km": 311.1,
+      "geo_precision": "city",
+      "price_label": "Entradas en venta (consultar ticketera)",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Fecha publicada en la agenda de IndieHoy en Refugio Pinamar.",
+      "url": "https://indiehoy.com/agenda/vale-acevedo-en-pinamar/",
+      "source": "indiehoy",
+      "source_label": "IndieHoy",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -1979,7 +2293,41 @@
       "source": "bebopclub",
       "source_label": "Bebop Club",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "rec-hueter-en-la-tangente-270106",
+      "title": "Hueter en La Tangente",
+      "category": "recital",
+      "subcategory": "under",
+      "subcategory_label": "Under / Clubes",
+      "tags": [
+        "Under / Club",
+        "La Tangente"
+      ],
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "date_label": "Mié 6 ene 2027",
+      "is_long_running": false,
+      "venue": "La Tangente",
+      "neighborhood": "Palermo",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.5835,
+      "lng": -58.4397,
+      "distance_km": 3.9,
+      "geo_precision": "venue",
+      "price_label": "Entradas en venta (consultar ticketera)",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Fecha publicada en la agenda de IndieHoy en La Tangente.",
+      "url": "https://indiehoy.com/agenda/hueter-en-la-tangente/",
+      "source": "indiehoy",
+      "source_label": "IndieHoy",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2014,7 +2362,7 @@
       "source": "curated",
       "source_label": "Verificado · Cartelera BA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2047,8 +2395,8 @@
       "url": "https://elcamarindelasmusas.com/",
       "source": "camarin",
       "source_label": "El Camarín de las Musas",
-      "first_seen": "2026-12-15",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2081,8 +2429,8 @@
       "url": "https://entradas.cckonex.org/event/dario-soledad-los-dioses-del-amor",
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2115,8 +2463,8 @@
       "url": "https://elcamarindelasmusas.com/",
       "source": "camarin",
       "source_label": "El Camarín de las Musas",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2149,8 +2497,8 @@
       "url": "https://indiehoy.com/agenda/lucas-sequeira-la-lovely-band-en-strummer/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2184,7 +2532,7 @@
       "source": "bebopclub",
       "source_label": "Bebop Club",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2217,8 +2565,8 @@
       "url": "https://indiehoy.com/agenda/ekathe-y-palta-the-mood-en-niceto-club/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2253,7 +2601,7 @@
       "source": "curated",
       "source_label": "Verificado · Cartelera BA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2288,7 +2636,7 @@
       "source": "curated",
       "source_label": "Verificado · Multiteatro",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2323,7 +2671,7 @@
       "source": "curated",
       "source_label": "Verificado · Vicente López",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2357,7 +2705,7 @@
       "source": "trailrunning_ar",
       "source_label": "TrailRunning.ar",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2392,7 +2740,7 @@
       "source": "curated",
       "source_label": "Verificado · Antis Outdoor",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2428,7 +2776,7 @@
       "source": "curated",
       "source_label": "Verificado · El Anfi",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2461,8 +2809,8 @@
       "url": "https://elcamarindelasmusas.com/",
       "source": "camarin",
       "source_label": "El Camarín de las Musas",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2496,7 +2844,7 @@
       "source": "camarin",
       "source_label": "El Camarín de las Musas",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2531,7 +2879,7 @@
       "source": "curated",
       "source_label": "Verificado · Cartelera BA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2566,7 +2914,7 @@
       "source": "curated",
       "source_label": "Verificado · Vicente López",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2599,8 +2947,8 @@
       "url": "https://elcamarindelasmusas.com/",
       "source": "camarin",
       "source_label": "El Camarín de las Musas",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2635,7 +2983,7 @@
       "source": "curated",
       "source_label": "Verificado · Metropolitan",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2668,8 +3016,8 @@
       "url": "https://indiehoy.com/agenda/festival-bai-bai-bahiano-en-chapadmalal/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2704,7 +3052,7 @@
       "source": "curated",
       "source_label": "Verificado · GoTrail",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2739,7 +3087,7 @@
       "source": "curated",
       "source_label": "Verificado · Huka",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2774,7 +3122,7 @@
       "source": "curated",
       "source_label": "Verificado · GoTrail",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2807,8 +3155,42 @@
       "url": "https://ticketera.bebopclub.com.ar/evento/c9eb211c-7aa0-461c-bbc8-e4628db84350",
       "source": "bebopclub",
       "source_label": "Bebop Club",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "rec-una-noche-de-cristal-biodrama-ricote-270113",
+      "title": "Una noche de cristal: Biodrama Ricotero",
+      "category": "recital",
+      "subcategory": "salas",
+      "subcategory_label": "Salas medianas",
+      "tags": [
+        "Konex",
+        "Experiencias"
+      ],
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "date_label": "Miércoles 13 de enero 20 hs",
+      "is_long_running": false,
+      "venue": "Ciudad Cultural Konex (Sarmiento 3131, Abasto)",
+      "neighborhood": "Abasto",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6064,
+      "lng": -58.4106,
+      "distance_km": 2.7,
+      "geo_precision": "venue",
+      "price_label": "Entradas en entradas.cckonex.org",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Programación oficial de Ciudad Cultural Konex (Experiencias).",
+      "url": "https://entradas.cckonex.org/event/una-noche-de-cristal-biodrama-ricotero",
+      "source": "konex",
+      "source_label": "Ciudad Cultural Konex",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2842,7 +3224,7 @@
       "source": "bebopclub",
       "source_label": "Bebop Club",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2875,8 +3257,8 @@
       "url": "https://entradas.cckonex.org/event/karaoke-ricotero",
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2909,8 +3291,8 @@
       "url": "https://ticketera.bebopclub.com.ar/evento/b34a656c-4045-489a-9263-c58213742951",
       "source": "bebopclub",
       "source_label": "Bebop Club",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2944,7 +3326,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -2977,8 +3359,8 @@
       "url": "https://elcamarindelasmusas.com/",
       "source": "camarin",
       "source_label": "El Camarín de las Musas",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3012,7 +3394,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3047,7 +3429,7 @@
       "source": "curated",
       "source_label": "Verificado · Movistar Arena",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3080,8 +3462,42 @@
       "url": "https://ticketera.bebopclub.com.ar/evento/3587037a-0423-4f70-a974-d1ad1a922759",
       "source": "bebopclub",
       "source_label": "Bebop Club",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "rec-la-nac-rock-etiqueta-negra-270116",
+      "title": "La Nac & Rock: Etiqueta Negra",
+      "category": "recital",
+      "subcategory": "salas",
+      "subcategory_label": "Salas medianas",
+      "tags": [
+        "Konex",
+        "Música"
+      ],
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "date_label": "Sábado 16 de enero 22 hs",
+      "is_long_running": false,
+      "venue": "Ciudad Cultural Konex (Sarmiento 3131, Abasto)",
+      "neighborhood": "Abasto",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6064,
+      "lng": -58.4106,
+      "distance_km": 2.7,
+      "geo_precision": "venue",
+      "price_label": "Entradas en entradas.cckonex.org",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Programación oficial de Ciudad Cultural Konex (Música).",
+      "url": "https://entradas.cckonex.org/event/la-nac-rock-etiqueta-negra",
+      "source": "konex",
+      "source_label": "Ciudad Cultural Konex",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3115,7 +3531,7 @@
       "source": "camarin",
       "source_label": "El Camarín de las Musas",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3149,7 +3565,7 @@
       "source": "camarin",
       "source_label": "El Camarín de las Musas",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3182,8 +3598,42 @@
       "url": "https://indiehoy.com/agenda/festival-bai-bai-los-tabaleros-en-chapadmalal/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "rec-javier-malosetti-en-pinamar-270116",
+      "title": "Javier Malosetti en Pinamar",
+      "category": "recital",
+      "subcategory": "under",
+      "subcategory_label": "Under / Clubes",
+      "tags": [
+        "Under / Club",
+        "Refugio Pinamar"
+      ],
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "date_label": "Sáb 16 ene 2027",
+      "is_long_running": false,
+      "venue": "Refugio Pinamar",
+      "neighborhood": "Pinamar",
+      "province": "Buenos Aires",
+      "zone": "Interior",
+      "lat": -37.1079,
+      "lng": -56.8615,
+      "distance_km": 311.1,
+      "geo_precision": "city",
+      "price_label": "Entradas en venta (consultar ticketera)",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Fecha publicada en la agenda de IndieHoy en Refugio Pinamar.",
+      "url": "https://indiehoy.com/agenda/javier-malosetti-en-pinamar/",
+      "source": "indiehoy",
+      "source_label": "IndieHoy",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3216,8 +3666,8 @@
       "url": "https://entradas.cckonex.org/event/patricio-rey-y-sus-redonditos-de-ricota",
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3250,8 +3700,42 @@
       "url": "https://ticketera.bebopclub.com.ar/evento/fba9900e-d8d7-4b10-adb6-bbc49c0521ba",
       "source": "bebopclub",
       "source_label": "Bebop Club",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "rec-javier-madrazo-ft-juan-cruz-de-urqui-270117",
+      "title": "Javier Madrazo | Ft. Juan Cruz de Urquiza, Ciro Gamallo, Sebastián de Urquiza y Jerónimo Quaglia",
+      "category": "recital",
+      "subcategory": "jazz_autor",
+      "subcategory_label": "Jazz / Autor",
+      "tags": [
+        "Jazz / Soul",
+        "Palermo"
+      ],
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "date_label": "Dom 17 ene 2027",
+      "is_long_running": false,
+      "venue": "Bebop Club (Uriarte 1658, Palermo)",
+      "neighborhood": "Palermo",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.588,
+      "lng": -58.4293,
+      "distance_km": 3.5,
+      "geo_precision": "venue",
+      "price_label": "Entradas en ticketera Bebop",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Show en vivo en Bebop Club, club referente de jazz, soul y música de autor en Palermo.",
+      "url": "https://ticketera.bebopclub.com.ar/evento/3d236340-7c2a-4954-a1ea-3389146746cb",
+      "source": "bebopclub",
+      "source_label": "Bebop Club",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3285,7 +3769,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3318,8 +3802,8 @@
       "url": "https://indiehoy.com/agenda/poseidotica-en-niceto-club-3/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3353,7 +3837,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3387,7 +3871,7 @@
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3422,7 +3906,7 @@
       "source": "curated",
       "source_label": "Verificado · Konex",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3456,7 +3940,7 @@
       "source": "bebopclub",
       "source_label": "Bebop Club",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3490,7 +3974,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3523,8 +4007,450 @@
       "url": "https://indiehoy.com/agenda/sinestesia-en-strummer/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "rec-sol-feige-102-3-yacht-rock-edition-s-270123",
+      "title": "SOL FEIGE 102.3 | Yacht Rock Edition | Simply Red, TOTO, Hall & Oates y más",
+      "category": "recital",
+      "subcategory": "jazz_autor",
+      "subcategory_label": "Jazz / Autor",
+      "tags": [
+        "Jazz / Soul",
+        "Palermo"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "date_label": "Sáb 23 ene 2027",
+      "is_long_running": false,
+      "venue": "Bebop Club (Uriarte 1658, Palermo)",
+      "neighborhood": "Palermo",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.588,
+      "lng": -58.4293,
+      "distance_km": 3.5,
+      "geo_precision": "venue",
+      "price_label": "Entradas en ticketera Bebop",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Show en vivo en Bebop Club, club referente de jazz, soul y música de autor en Palermo.",
+      "url": "https://ticketera.bebopclub.com.ar/evento/5403c985-3a40-4cdf-b26f-e6ceba828898",
+      "source": "bebopclub",
+      "source_label": "Bebop Club",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-argentinismos-de-cecilia-ivanchevich-270123",
+      "title": "Argentinismos, de Cecilia Ivanchevich",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-12-12",
+      "date_label": "23 ene – 12 dic 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Cecilia Ivanchevich presenta Argentinismos , una obra de sitio específico diseñada especialmente para el friso de la Sala Argentina . Su título, junto con los colores azul, celeste y blanco, alude a los símbolos patrios y, en especial, a las variaciones cromát",
+      "url": "https://palaciolibertad.gob.ar/events/argentinismos-de-cecilia-ivanchevich/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-geometria-de-la-voz-josefina-oliver--270123",
+      "title": "Geometría de la voz. Josefina Oliver (1875-1956) / Julie Méndez Ezcurra (1949-1991)",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-04-11",
+      "date_label": "23 ene – 11 abr 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Geometría de la voz exhibe parte de los archivos que dan cuenta de la historia de la fotografía argentina desde la mirada de dos artistas de distintas épocas. Con investigación y curaduría de Patricia Viaña y Guillermo Ueno , la exposición cuenta con fotografí",
+      "url": "https://palaciolibertad.gob.ar/events/geometria-de-la-voz-josefina-oliver-1875-1956-julie-mendez-ezcurra-1949-1991/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-hacer-un-paisaje-de-magdalena-molina-270123",
+      "title": "Hacer un paisaje, de Magdalena Molinari",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-04-25",
+      "date_label": "23 ene – 25 abr 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Hacer un paisaje es una instalación lumínica de Magdalena Molinari que se embebe, se amalgama y se refleja en su vínculo con el edificio. Ubicada en el cuarto piso, la obra crea un interespacio inmersivo que se puede habitar. Las interferencias físicas de los",
+      "url": "https://palaciolibertad.gob.ar/events/hacer-un-paisaje-de-magdalena-molinari/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-las-canciones-de-amor-que-valian-la--270123",
+      "title": "Las canciones de amor que valían la pena siempre fueron canciones tristes",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-05-16",
+      "date_label": "23 ene – 16 may 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Las canciones de amor que valían la pena siempre fueron canciones tristes reúne un conjunto de trabajos que abordan el amor contemporáneo desde sus formas más diversas y, muchas veces, más difíciles: el deseo mediado por aplicaciones y algoritmos, la memoria d",
+      "url": "https://palaciolibertad.gob.ar/events/las-canciones-de-amor-que-valian-la-pena-siempre-fueron-canciones-tristes/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-las-formas-que-repito-en-mi-corazon--270123",
+      "title": "Las formas que repito en mi corazón, de Dana Ferrari",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-04-25",
+      "date_label": "23 ene – 25 abr 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Las formas que repito en mi corazón es una instalación de Dana Ferrari que transforma el espacio aéreo en una escena de ritmos sensoriales que conecta visualmente el subsuelo con el primer piso. La propuesta consiste en una serie de luminarias cilíndricas, pie",
+      "url": "https://palaciolibertad.gob.ar/events/las-formas-que-repito-en-mi-corazon-de-dana-ferrari/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-mercedes-sosa-fotografa-270123",
+      "title": "Mercedes Sosa fotógrafa",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-05-16",
+      "date_label": "23 ene – 16 may 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Mercedes Sosa fotógrafa es una exposición de fotografías y cartas realizadas por quien supo convertirse en “la voz de América Latina” durante su estadía en Europa entre las décadas de 1970 y 1980. La muestra permite descubrir una dimensión poco conocida de est",
+      "url": "https://palaciolibertad.gob.ar/events/mercedes-sosa-fotografa/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-no-me-quedan-mas-lagrimas-de-mariela-270123",
+      "title": "No me quedan más lágrimas, de Mariela Yeregui",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-04-11",
+      "date_label": "23 ene – 11 abr 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "En No me quedan más lágrimas , las obras interdisciplinarias de Mariela Yeregui , acompañadas por óleos de Julia Pagani y diseño sonoro de Mene Savasta , toman el gesto efímero de la lágrima para convertirlo en textura, ritmo, imagen y sistema. Instalaciones,",
+      "url": "https://palaciolibertad.gob.ar/events/no-me-quedan-mas-lagrimas-de-mariela-yeregui/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-pulsacion-de-iara-freiberg-270123",
+      "title": "Pulsación, de Iara Freiberg",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-12-12",
+      "date_label": "23 ene – 12 dic 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Pulsación es una intervención de sitio específico para pasillo de pisos superiores de la artista Iara Freiberg. Una gran esfera emerge en la frontera imprecisa entre el quinto y el sexto piso y se proyecta hacia el vacío. Esta entidad virtual requiere que el c",
+      "url": "https://palaciolibertad.gob.ar/events/pulsacion-de-iara-freiberg/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-re-parar-270123",
+      "title": "Re.parar",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-04-11",
+      "date_label": "23 ene – 11 abr 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Con instalaciones de video, obras textiles y esculturas contemporáneas, Re.parar es una exhibición que reúne a artistas que trabajan en torno a la idea y la práctica del cuidado. Reparar es una acción que interrumpe la lógica del descarte y que busca asumir el",
+      "url": "https://palaciolibertad.gob.ar/events/re-parar/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-tita-merello-una-diva-plebeya-270123",
+      "title": "Tita Merello. Una diva plebeya",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-03-28",
+      "date_label": "23 ene – 28 mar 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Tita Merello. Una diva plebeya es una exhibición en la que obras contemporáneas y materiales de época rinden homenaje a una mujer que se construyó a sí misma y se convirtió en un ícono nacional. Cantante y actriz, Tita Merello se encuentra entre las grandes fi",
+      "url": "https://palaciolibertad.gob.ar/events/tita-merello-una-diva-plebeya/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-trae-tu-dedo-aqui-mira-mis-manos-ext-270123",
+      "title": "Trae tu dedo aquí, mira mis manos. Extiende tu mano y colócala a mi lado, de Nino Cais",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-05-16",
+      "date_label": "23 ene – 16 may 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "Trae tu dedo aquí, mira mis manos. Extiende tu mano y colócala a mi lado es una instalación de sitio específico de Nino Cais que invita a reflexionar sobre los modos en que la materialidad de las imágenes participa en nuestra mirada de la realidad. El artista",
+      "url": "https://palaciolibertad.gob.ar/events/trae-tu-dedo-aqui-mira-mis-manos-extiende-tu-mano-y-colocala-a-mi-lado-de-nino-cais/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "eve-un-edificio-entre-dos-mundos-la-hist-270123",
+      "title": "Un edificio entre dos mundos. La historia del antiguo Palacio de Correos",
+      "category": "eventos",
+      "subcategory": "especial",
+      "subcategory_label": "Charlas / Especiales",
+      "tags": [
+        "Palacio Libertad",
+        "Gratis"
+      ],
+      "start_date": "2027-01-23",
+      "end_date": "2027-12-12",
+      "date_label": "23 ene – 12 dic 2027",
+      "is_long_running": true,
+      "venue": "Palacio Libertad (Sarmiento 151, San Nicolás)",
+      "neighborhood": "San Nicolás",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6035,
+      "lng": -58.3694,
+      "distance_km": 6.4,
+      "geo_precision": "venue",
+      "price_label": "Entrada gratuita (con o sin reserva)",
+      "is_free": true,
+      "ticket_status": "libre",
+      "sale_opens": "",
+      "description": "A modo de exploración entre el pasado del antiguo Palacio de Correos y Telégrafos y sus nuevos espacios contemporáneos, Un edificio entre dos mundos invita a descubrir la historia del edificio y su transformación en el centro cultural más grande de América Lat",
+      "url": "https://palaciolibertad.gob.ar/events/un-edificio-entre-dos-mundos-la-historia-del-antiguo-palacio-de-correos/",
+      "source": "palaciolibertad",
+      "source_label": "Palacio Libertad (CCK)",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3560,7 +4486,7 @@
       "source": "curated",
       "source_label": "Verificado · MALBA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3595,7 +4521,7 @@
       "source": "curated",
       "source_label": "Verificado · GoTrail",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3629,7 +4555,7 @@
       "source": "bebopclub",
       "source_label": "Bebop Club",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3662,8 +4588,8 @@
       "url": "https://indiehoy.com/agenda/festival-bai-bai-adrian-berra-en-chapadmalal/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3698,7 +4624,7 @@
       "source": "curated",
       "source_label": "Verificado · AFA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3732,7 +4658,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3765,8 +4691,42 @@
       "url": "https://ticketera.bebopclub.com.ar/evento/c6c8c1ea-6148-4539-aa2a-1d9e6ed3f86e",
       "source": "bebopclub",
       "source_label": "Bebop Club",
-      "first_seen": "2026-12-15",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "rec-pibes-chorros-270128",
+      "title": "Pibes Chorros",
+      "category": "recital",
+      "subcategory": "salas",
+      "subcategory_label": "Salas medianas",
+      "tags": [
+        "Konex",
+        "Música"
+      ],
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "date_label": "Jueves 28 de enero 19 hs",
+      "is_long_running": false,
+      "venue": "Ciudad Cultural Konex (Sarmiento 3131, Abasto)",
+      "neighborhood": "Abasto",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.6064,
+      "lng": -58.4106,
+      "distance_km": 2.7,
+      "geo_precision": "venue",
+      "price_label": "Entradas en entradas.cckonex.org",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Programación oficial de Ciudad Cultural Konex (Música).",
+      "url": "https://entradas.cckonex.org/event/pibes-chorros",
+      "source": "konex",
+      "source_label": "Ciudad Cultural Konex",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3800,7 +4760,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3835,7 +4795,7 @@
       "source": "curated",
       "source_label": "Verificado · Niceto",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3868,8 +4828,8 @@
       "url": "https://indiehoy.com/agenda/festival-bai-bai-fran-charco-en-chapadmalal/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3902,8 +4862,8 @@
       "url": "https://entradas.cckonex.org/event/alan-sutton-y-las-criaturitas-de-la-ansiedad",
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3937,7 +4897,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -3971,7 +4931,7 @@
       "source": "bebopclub",
       "source_label": "Bebop Club",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4005,7 +4965,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4039,7 +4999,7 @@
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4073,7 +5033,7 @@
       "source": "camarin",
       "source_label": "El Camarín de las Musas",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4107,7 +5067,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4140,8 +5100,8 @@
       "url": "https://indiehoy.com/agenda/vritni-harsh-en-niceto-club/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4175,7 +5135,7 @@
       "source": "bebopclub",
       "source_label": "Bebop Club",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4208,8 +5168,8 @@
       "url": "https://indiehoy.com/agenda/festival-bai-bai-los-espiritus-en-chapadmalal/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4242,8 +5202,8 @@
       "url": "https://entradas.cckonex.org/event/dancing-mood",
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4280,7 +5240,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4314,7 +5274,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4349,7 +5309,7 @@
       "source": "curated",
       "source_label": "Verificado · Estadio",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4384,7 +5344,7 @@
       "source": "curated",
       "source_label": "Verificado · GCBA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4418,7 +5378,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4453,7 +5413,7 @@
       "source": "curated",
       "source_label": "Verificado · Oficial",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4488,7 +5448,7 @@
       "source": "curated",
       "source_label": "Verificado · Edén Entradas",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4524,7 +5484,41 @@
       "source": "trailrunning_ar",
       "source_label": "TrailRunning.ar",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "rec-elis-tom-ba-jazz-experience-x-josi-d-270207",
+      "title": "Elis & Tom | BA Jazz Experience | x Josi Dias + Iván Buraschi 4tet",
+      "category": "recital",
+      "subcategory": "jazz_autor",
+      "subcategory_label": "Jazz / Autor",
+      "tags": [
+        "Jazz / Soul",
+        "Palermo"
+      ],
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "date_label": "Dom 7 feb 2027",
+      "is_long_running": false,
+      "venue": "Bebop Club (Uriarte 1658, Palermo)",
+      "neighborhood": "Palermo",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.588,
+      "lng": -58.4293,
+      "distance_km": 3.5,
+      "geo_precision": "venue",
+      "price_label": "Entradas en ticketera Bebop",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Show en vivo en Bebop Club, club referente de jazz, soul y música de autor en Palermo.",
+      "url": "https://ticketera.bebopclub.com.ar/evento/505afab5-038d-4480-a772-820204de937d",
+      "source": "bebopclub",
+      "source_label": "Bebop Club",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4558,7 +5552,7 @@
       "source": "trailrunning_ar",
       "source_label": "TrailRunning.ar",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4592,7 +5586,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4626,7 +5620,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4661,7 +5655,7 @@
       "source": "curated",
       "source_label": "Verificado · Movistar Arena",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4694,8 +5688,8 @@
       "url": "https://indiehoy.com/agenda/wild-nothing-argentina-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4728,8 +5722,8 @@
       "url": "https://entradas.cckonex.org/event/estelares",
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4763,7 +5757,7 @@
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4797,7 +5791,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4830,8 +5824,8 @@
       "url": "https://entradas.cckonex.org/event/la-re-fiesta",
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4865,7 +5859,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4898,8 +5892,8 @@
       "url": "https://www.clubdecorredores.com/carreras/538/Saucony-Sunset-Run/",
       "source": "clubdecorredores",
       "source_label": "Club de Corredores",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4932,8 +5926,8 @@
       "url": "https://elcamarindelasmusas.com/",
       "source": "camarin",
       "source_label": "El Camarín de las Musas",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -4967,7 +5961,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5001,7 +5995,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5035,7 +6029,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5069,7 +6063,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5104,7 +6098,7 @@
       "source": "curated",
       "source_label": "Verificado · CTBA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5137,8 +6131,8 @@
       "url": "https://indiehoy.com/agenda/feli-colina-en-niceto-club-3/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5172,7 +6166,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5205,8 +6199,8 @@
       "url": "https://indiehoy.com/agenda/big-youth-en-argentina/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5241,7 +6235,7 @@
       "source": "curated",
       "source_label": "Verificado · Niceto",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5275,7 +6269,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5308,8 +6302,8 @@
       "url": "https://indiehoy.com/agenda/chelsea-wolfe-argentina-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-15",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5343,7 +6337,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5376,8 +6370,8 @@
       "url": "https://trailrunning.ar/calendario/aconcagua-ultra-trail",
       "source": "trailrunning_ar",
       "source_label": "TrailRunning.ar",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5412,7 +6406,7 @@
       "source": "curated",
       "source_label": "Verificado · GoTrail",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5445,8 +6439,8 @@
       "url": "https://entradas.cckonex.org/event/los-perez-garcia",
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5479,8 +6473,8 @@
       "url": "https://entradas.cckonex.org/event/canticuenticos",
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5514,7 +6508,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5549,7 +6543,7 @@
       "source": "curated",
       "source_label": "Verificado · Estadio",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5582,8 +6576,8 @@
       "url": "https://indiehoy.com/agenda/la-mono-baltasar-comotto-en-niceto-club/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5617,7 +6611,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5651,7 +6645,7 @@
       "source": "trailrunning_ar",
       "source_label": "TrailRunning.ar",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5685,7 +6679,7 @@
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5719,7 +6713,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5753,7 +6747,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5787,7 +6781,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5822,7 +6816,7 @@
       "source": "curated",
       "source_label": "Verificado · GoTrail",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5856,7 +6850,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5889,8 +6883,8 @@
       "url": "https://indiehoy.com/agenda/no-me-toques-en-niceto-club/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5924,7 +6918,7 @@
       "source": "konex",
       "source_label": "Ciudad Cultural Konex",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5959,7 +6953,7 @@
       "source": "curated",
       "source_label": "Verificado · Movistar Arena",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -5993,7 +6987,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6027,7 +7021,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6061,7 +7055,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6095,7 +7089,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6129,7 +7123,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6163,7 +7157,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6197,7 +7191,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6230,8 +7224,8 @@
       "url": "https://indiehoy.com/agenda/alejandro-sanz-argentina-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6265,7 +7259,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6299,7 +7293,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6334,7 +7328,7 @@
       "source": "curated",
       "source_label": "Verificado · AllAccess",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6368,7 +7362,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6402,7 +7396,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6436,7 +7430,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6469,8 +7463,8 @@
       "url": "https://indiehoy.com/agenda/nick-oliveri-lujuria-en-niceto-club/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6505,7 +7499,7 @@
       "source": "curated",
       "source_label": "Verificado · Oficial",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6539,7 +7533,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6573,7 +7567,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6607,7 +7601,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6642,7 +7636,7 @@
       "source": "curated",
       "source_label": "Verificado · GoTrail",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6676,7 +7670,7 @@
       "source": "trailrunning_ar",
       "source_label": "TrailRunning.ar",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6710,7 +7704,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6744,7 +7738,7 @@
       "source": "clubdecorredores",
       "source_label": "Club de Corredores",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6779,7 +7773,7 @@
       "source": "curated",
       "source_label": "Verificado · Corro",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6812,8 +7806,8 @@
       "url": "https://indiehoy.com/agenda/alejandro-sanz-movistar-arena-argentina-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6847,7 +7841,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6881,7 +7875,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6915,7 +7909,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6949,7 +7943,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -6983,7 +7977,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7017,7 +8011,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7051,7 +8045,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7085,7 +8079,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7120,7 +8114,7 @@
       "source": "curated",
       "source_label": "Verificado · Oficial",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7154,7 +8148,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7188,7 +8182,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7223,7 +8217,7 @@
       "source": "curated",
       "source_label": "Verificado · La Tangente",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7257,7 +8251,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7292,7 +8286,7 @@
       "source": "curated",
       "source_label": "Verificado · GCBA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7327,7 +8321,7 @@
       "source": "curated",
       "source_label": "Verificado · GoTrail",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7361,7 +8355,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7395,7 +8389,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7429,7 +8423,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7463,7 +8457,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7497,7 +8491,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7531,7 +8525,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7564,8 +8558,8 @@
       "url": "https://indiehoy.com/agenda/qlokura-movistar-arena-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7598,8 +8592,8 @@
       "url": "https://indiehoy.com/agenda/molly-nilsson-argentina-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7632,8 +8626,8 @@
       "url": "https://indiehoy.com/agenda/rock-en-baradero-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7667,7 +8661,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7701,7 +8695,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7735,7 +8729,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7772,7 +8766,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7808,7 +8802,7 @@
       "source": "trailrunning_ar",
       "source_label": "TrailRunning.ar",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7842,7 +8836,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7878,7 +8872,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7912,7 +8906,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7945,8 +8939,8 @@
       "url": "https://indiehoy.com/agenda/chuwi-argentina-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -7981,7 +8975,7 @@
       "source": "curated",
       "source_label": "Verificado · Operador",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8018,7 +9012,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8052,7 +9046,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8086,7 +9080,41 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "rec-patrick-watson-en-argentina-270406",
+      "title": "Patrick Watson en Argentina",
+      "category": "recital",
+      "subcategory": "salas",
+      "subcategory_label": "Salas medianas",
+      "tags": [
+        "Sala mediana",
+        "Teatro Vorterix"
+      ],
+      "start_date": "2027-04-06",
+      "end_date": "2027-04-06",
+      "date_label": "Mar 6 abr 2027",
+      "is_long_running": false,
+      "venue": "Teatro Vorterix",
+      "neighborhood": "Colegiales",
+      "province": "CABA",
+      "zone": "CABA",
+      "lat": -34.5763,
+      "lng": -58.4517,
+      "distance_km": 4.9,
+      "geo_precision": "venue",
+      "price_label": "Entradas en venta (consultar ticketera)",
+      "is_free": false,
+      "ticket_status": "abierta",
+      "sale_opens": "",
+      "description": "Fecha publicada en la agenda de IndieHoy en Teatro Vorterix.",
+      "url": "https://indiehoy.com/agenda/patrick-watson-argentina-entradas/",
+      "source": "indiehoy",
+      "source_label": "IndieHoy",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8121,7 +9149,7 @@
       "source": "curated",
       "source_label": "Verificado · Movistar Arena",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8155,7 +9183,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8190,7 +9218,7 @@
       "source": "curated",
       "source_label": "Verificado · Oficial",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8224,7 +9252,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8259,7 +9287,7 @@
       "source": "curated",
       "source_label": "Verificado · Oficial",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8292,8 +9320,8 @@
       "url": "https://indiehoy.com/agenda/cazzu-movistar-arena-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8327,7 +9355,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8362,7 +9390,7 @@
       "source": "curated",
       "source_label": "Verificado · Oficial",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8396,7 +9424,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8430,7 +9458,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8464,7 +9492,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8499,7 +9527,7 @@
       "source": "curated",
       "source_label": "Verificado · EnigmaTickets",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8533,7 +9561,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8568,7 +9596,7 @@
       "source": "curated",
       "source_label": "Verificado · Movistar Arena",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8602,7 +9630,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8637,7 +9665,7 @@
       "source": "curated",
       "source_label": "Verificado · Fundación El Libro",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8671,7 +9699,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8705,7 +9733,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8739,7 +9767,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8773,7 +9801,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8808,7 +9836,7 @@
       "source": "curated",
       "source_label": "Verificado · Agenda Rock",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8842,7 +9870,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8875,8 +9903,8 @@
       "url": "https://trailrunning.ar/calendario/champa-ultra-race",
       "source": "trailrunning_ar",
       "source_label": "TrailRunning.ar",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8909,8 +9937,8 @@
       "url": "https://indiehoy.com/agenda/andres-calamaro-movistar-arena-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8944,7 +9972,7 @@
       "source": "agendadecine",
       "source_label": "Agenda de Cine",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -8977,8 +10005,8 @@
       "url": "https://indiehoy.com/agenda/ed-maverick-argentina-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-15",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9013,7 +10041,7 @@
       "source": "curated",
       "source_label": "Verificado · Oficial",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9050,7 +10078,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9084,7 +10112,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9118,7 +10146,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9152,7 +10180,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9186,7 +10214,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9223,7 +10251,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9256,8 +10284,8 @@
       "url": "https://indiehoy.com/agenda/manuel-turizo-argentina/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9291,7 +10319,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9325,7 +10353,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9358,7 +10386,7 @@
       "source": "clubdecorredores",
       "source_label": "Club de Corredores",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9392,7 +10420,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9425,8 +10453,8 @@
       "url": "https://indiehoy.com/agenda/chechi-de-marcos-en-niceto-club-2/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-24",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9461,7 +10489,7 @@
       "source": "curated",
       "source_label": "Verificado · Gaumont",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9495,7 +10523,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9530,7 +10558,7 @@
       "source": "curated",
       "source_label": "Verificado · AFA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9565,7 +10593,7 @@
       "source": "curated",
       "source_label": "Verificado · Calendario CABA",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9599,7 +10627,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9633,7 +10661,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9667,7 +10695,7 @@
       "source": "indiehoy",
       "source_label": "IndieHoy",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9702,7 +10730,7 @@
       "source": "curated",
       "source_label": "Verificado · Oficial",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9735,8 +10763,8 @@
       "url": "https://indiehoy.com/agenda/soul-asylum-argentina-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-17",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9769,8 +10797,8 @@
       "url": "https://indiehoy.com/agenda/hot-water-music-en-argentina-2027/",
       "source": "indiehoy",
       "source_label": "IndieHoy",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     },
     {
@@ -9804,8 +10832,8 @@
       "url": "http://centroculturalrecoleta.org/agenda/el-juguete-rabioso-100-anos",
       "source": "ccrecoleta",
       "source_label": "CC Recoleta",
-      "first_seen": "2026-12-21",
-      "last_verified": "2026-12-28",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
       "notes": ""
     }
   ]
