@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-30T20:23:50-03:00",
+  "generated_at": "2026-12-30T20:52:45-03:00",
   "reference_date": "2026-12-30",
   "horizon_days": 186,
   "reference_location": {
@@ -75,8 +75,8 @@
       "proxima": 10
     },
     "sources_ok": 16,
-    "sources_live": 16,
-    "sources_cached": 0,
+    "sources_live": 14,
+    "sources_cached": 2,
     "sources_total": 16
   },
   "sources": [
@@ -158,20 +158,6 @@
       "error": ""
     },
     {
-      "id": "mnba",
-      "name": "Museo Nacional de Bellas Artes",
-      "status": "ok",
-      "raw_count": 6,
-      "error": ""
-    },
-    {
-      "id": "palaciolibertad",
-      "name": "Palacio Libertad (CCK)",
-      "status": "ok",
-      "raw_count": 12,
-      "error": ""
-    },
-    {
       "id": "teatropicadero",
       "name": "Teatro Picadero",
       "status": "ok",
@@ -191,6 +177,20 @@
       "status": "ok",
       "raw_count": 0,
       "error": ""
+    },
+    {
+      "id": "mnba",
+      "name": "Museo Nacional de Bellas Artes",
+      "status": "cached",
+      "raw_count": 6,
+      "error": "Conservados de corrida previa (HTTP Error 403: Forbidden)"
+    },
+    {
+      "id": "palaciolibertad",
+      "name": "Palacio Libertad (CCK)",
+      "status": "cached",
+      "raw_count": 12,
+      "error": "Conservados de corrida previa (HTTP Error 403: Forbidden)"
     }
   ],
   "events": [
