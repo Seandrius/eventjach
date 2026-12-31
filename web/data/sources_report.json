@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-30T20:52:45-03:00",
+  "generated_at": "2026-12-31T15:30:42-03:00",
   "stats": {
-    "total": 310,
+    "total": 306,
     "by_category": {
       "deportivo": 33,
-      "cine": 8,
-      "teatro": 41,
+      "cine": 10,
+      "teatro": 35,
       "recital": 173,
       "eventos": 55
     },
     "by_zone": {
-      "CABA": 275,
+      "CABA": 271,
       "AMBA / Zona Norte": 8,
       "Interior": 27
     },
     "by_status": {
-      "libre": 36,
-      "abierta": 264,
+      "libre": 38,
+      "abierta": 258,
       "proxima": 10
     },
     "sources_ok": 16,
@@ -92,14 +92,14 @@
       "id": "indiehoy",
       "name": "IndieHoy Agenda",
       "status": "ok",
-      "raw_count": 149,
+      "raw_count": 150,
       "error": ""
     },
     {
       "id": "microteatro",
       "name": "Microteatro BA",
       "status": "ok",
-      "raw_count": 6,
+      "raw_count": 0,
       "error": ""
     },
     {
